@@ -1,0 +1,564 @@
+Script started on 2025-12-15 20:14:07+05:30 [TERM="xterm-256color" TTY="/dev/pts/0" COLUMNS="117" LINES="44"]
+                                                                                                                     ]0;kamod@Rana: ~/Secure_Web_Server_Project[0m[27m[24m[J[32m┌──([1m[32m[34mkamod㉿Rana[0m[34m[32m)-[[1m[32m[39m~/Secure_Web_Server_Project[0m[32m]
+└─[1m[32m[34m$[0m[34m[39m [K[?1h=[?2004hs[4ms[24m[4ms[24m[38;5;244mudo reboot now[39m[14D[4ms[39m[4mu[24m[24m[36ms[24m[36mu[39m[36ms[36mu[36md[39m[39m[4ms[39m[4mu[39m[4md[24m[4md[39m[4mo[24m[4m[32ms[4m[32mu[4m[32md[4m[32mo[24m[39m[4m[32mo[4m[32m [24m[39m[4m[32mo[24m[39m[24m[39m [39ma[39m [39m [39m [39m [39m [39m [39m [39m [39m [9D[4ma[24m[38;5;244mpt-get install linux-headers-$(uname -r)[39m[40D[4ma[39m[4mp[24m[4mp[39m[4mt[24m[24m[36ma[24m[36mp[24m[36mt[39m[36mt[36mu[39m[39m [39m [39m [39m [39m [39m [39m [39m [39m [39m [39m [39m [39m [39m [39m [39m [39m [39m [39m [39m [39m [39m [39m [39m [39m [39m [39m [39m [39m [39m [39m [39m [39m [39m [39m [39m [39m [37D[39m[4ma[39m[4mp[39m[4mt[39m[4mu[24m[4mt[24m[24m [24m[36ma[24m[36mp[24m[36mt[39m[38;5;244m-get install linux-headers-$(uname -r)[39m[38D[36mt[36m [39m[39m [39m [39m [39m [39m [39m [39m [39m [39m [39m [39m [39m [39m [39m [39m [39m [39m [39m [39m [39m [39m [39m [39m [39m [39m [39m [39m [39m [39m [39m [39m [39m [39m [39m [39m [39m [39m [37D[36mt[39m[39m [38;5;244mupdate && sudo apt upgrade -y[39m[29D[39mu[39mp[39md[39ma[39mt[39me[39m [39m [39m [39m [39m [39m [39m [39m [39m [39m [39m [39m [39m [39m [39m [39m [39m [39m [39m [39m [39m [39m [39m [23D[?1l>[?2004l
+[sudo] password for kamod: 
+[33m0% [Working][0m[33m0% [Waiting for headers][0m[33m                        0% [Working][0m            Get:1 http://kali.download/kali kali-rolling InRelease [34.0 kB]
+[33m0% [1 InRelease 6,812 B/34.0 kB 20%][0m[33m                                    0% [Working][0m[33m18% [Working][0m             Get:2 http://kali.download/kali kali-rolling/main amd64 Packages [20.9 MB]
+[33m18% [2 Packages 9,774 B/20.9 MB 0%][0m[33m20% [2 Packages 1,878 kB/20.9 MB 9%][0m[33m22% [2 Packages 3,719 kB/20.9 MB 18%][0m[33m24% [2 Packages 5,931 kB/20.9 MB 28%][0m[33m26% [2 Packages 8,012 kB/20.9 MB 38%][0m[33m                                     29% [2 Packages 10.0 MB/20.9 MB 48%][0m[33m31% [2 Packages 12.0 MB/20.9 MB 57%][0m[33m33% [2 Packages 14.0 MB/20.9 MB 67%][0m[33m35% [2 Packages 16.0 MB/20.9 MB 76%][0m[33m37% [2 Packages 17.9 MB/20.9 MB 86%][0m[33m39% [2 Packages 19.9 MB/20.9 MB 95%]                                                                  3,321 kB/s 16s[0m[33m40% [Working]                                                                                         3,321 kB/s 15s[0m[33m40% [2 Packages store 0 B] [Waiting for headers]                                                      3,321 kB/s 15s[0m                                                                                                                    Get:3 http://kali.download/kali kali-rolling/main amd64 Contents (deb) [52.6 MB]
+[33m40% [2 Packages store 0 B] [3 Contents-amd64 40.4 kB/52.6 MB 0%]                                      3,321 kB/s 15s[0m[33m43% [2 Packages store 0 B] [3 Contents-amd64 2,356 kB/52.6 MB 4%]                                     3,321 kB/s 15s[0m[33m45% [3 Contents-amd64 3,950 kB/52.6 MB 8%]                                                            3,321 kB/s 14s[0m[33m47% [3 Contents-amd64 5,929 kB/52.6 MB 11%]                                                           3,321 kB/s 14s[0m[33m49% [3 Contents-amd64 7,903 kB/52.6 MB 15%]                                                           3,321 kB/s 13s[0m[33m51% [3 Contents-amd64 9,878 kB/52.6 MB 19%]                                                           3,321 kB/s 12s[0m[33m54% [3 Contents-amd64 11.9 MB/52.6 MB 23%]                                                            3,321 kB/s 12s[0m[33m56% [3 Contents-amd64 13.9 MB/52.6 MB 26%]                                                            3,321 kB/s 11s[0m[33m58% [3 Contents-amd64 15.8 MB/52.6 MB 30%]                                                            3,321 kB/s 11s[0m[33m60% [3 Contents-amd64 17.8 MB/52.6 MB 34%]                                                            3,321 kB/s 10s[0m[33m62% [3 Contents-amd64 19.8 MB/52.6 MB 38%]                                                             3,321 kB/s 9s[0m[33m64% [3 Contents-amd64 21.8 MB/52.6 MB 41%]                                                             3,321 kB/s 9s[0m[33m66% [3 Contents-amd64 23.8 MB/52.6 MB 45%]                                                             3,942 kB/s 7s[0m[33m69% [3 Contents-amd64 25.8 MB/52.6 MB 49%]                                                             3,942 kB/s 6s[0m[33m70% [3 Contents-amd64 27.0 MB/52.6 MB 51%]                                                             3,942 kB/s 6s[0m[33m72% [3 Contents-amd64 29.3 MB/52.6 MB 56%]                                                             3,942 kB/s 6s[0m[33m75% [3 Contents-amd64 31.3 MB/52.6 MB 60%]                                                             3,942 kB/s 5s[0m[33m77% [3 Contents-amd64 33.3 MB/52.6 MB 63%]                                                             3,942 kB/s 5s[0m[33m79% [3 Contents-amd64 35.3 MB/52.6 MB 67%]                                                             3,942 kB/s 4s[0m[33m81% [3 Contents-amd64 37.2 MB/52.6 MB 71%]                                                             3,942 kB/s 3s[0m[33m83% [3 Contents-amd64 39.2 MB/52.6 MB 75%]                                                             3,942 kB/s 3s[0m[33m85% [3 Contents-amd64 41.2 MB/52.6 MB 78%]                                                             3,942 kB/s 2s[0m[33m87% [3 Contents-amd64 43.2 MB/52.6 MB 82%]                                                             3,942 kB/s 2s[0m[33m90% [3 Contents-amd64 45.2 MB/52.6 MB 86%]                                                             3,942 kB/s 1s[0m[33m92% [3 Contents-amd64 47.1 MB/52.6 MB 90%]                                                             3,879 kB/s 1s[0m[33m94% [3 Contents-amd64 49.1 MB/52.6 MB 93%]                                                             3,879 kB/s 0s[0m[33m96% [3 Contents-amd64 51.1 MB/52.6 MB 97%]                                                             3,879 kB/s 0s[0m[33m98% [3 Contents-amd64 52.6 MB/52.6 MB 100%]                                                            3,879 kB/s 0s[0m[33m98% [Waiting for headers]                                                                              3,879 kB/s 0s[0m                                                                                                                    Get:4 http://kali.download/kali kali-rolling/contrib amd64 Packages [114 kB]
+[33m98% [Waiting for headers]                                                                              3,879 kB/s 0s[0m                                                                                                                    Get:5 http://kali.download/kali kali-rolling/contrib amd64 Contents (deb) [255 kB]
+[33m98% [5 Contents-amd64 65.5 kB/255 kB 26%]                                                              3,879 kB/s 0s[0m[33m98% [3 Contents-amd64 store 0 B] [5 Contents-amd64 94.5 kB/255 kB 37%]                                 3,879 kB/s 0s[0m[33m98% [3 Contents-amd64 store 0 B]                                                                       3,879 kB/s 0s[0m                                                                                                                    Get:6 http://kali.download/kali kali-rolling/non-free-firmware amd64 Packages [11.9 kB]
+                                                                                                                    Get:7 http://kali.download/kali kali-rolling/non-free-firmware amd64 Contents (deb) [28.7 kB]
+[33m98% [3 Contents-amd64 store 0 B] [7 Contents-amd64 28.7 kB/28.7 kB 100%]                               3,879 kB/s 0s[0m[33m98% [3 Contents-amd64 store 0 B]                                                                       3,879 kB/s 0s[0m[33m98% [3 Contents-amd64 store 0 B]                                                                       3,879 kB/s 0s[0m[33m98% [3 Contents-amd64 store 0 B]                                                                       3,879 kB/s 0s[0m[33m98% [3 Contents-amd64 store 0 B]                                                                       3,879 kB/s 0s[0m[33m98% [3 Contents-amd64 store 0 B]                                                                       3,879 kB/s 0s[0m[33m98% [3 Contents-amd64 store 0 B]                                                                       3,879 kB/s 0s[0m[33m98% [3 Contents-amd64 store 0 B]                                                                       3,879 kB/s 0s[0m[33m98% [3 Contents-amd64 store 0 B]                                                                       3,879 kB/s 0s[0m[33m98% [3 Contents-amd64 store 0 B]                                                                       3,879 kB/s 0s[0m[33m98% [3 Contents-amd64 store 0 B]                                                                         955 kB/s 0s[0m[33m98% [3 Contents-amd64 store 0 B]                                                                         955 kB/s 0s[0m[33m98% [Working]                                                                                            955 kB/s 0s[0m[33m98% [4 Packages store 0 B]                                                                               955 kB/s 0s[0m[33m99% [Working]                                                                                            955 kB/s 0s[0m[33m99% [5 Contents-amd64 store 0 B]                                                                         955 kB/s 0s[0m[33m99% [Working]                                                                                            955 kB/s 0s[0m[33m99% [6 Packages store 0 B]                                                                               955 kB/s 0s[0m[33m100% [Working]                                                                                           955 kB/s 0s[0m[33m100% [7 Contents-amd64 store 0 B]                                                                        955 kB/s 0s[0m[33m100% [Working]                                                                                           955 kB/s 0s[0m                                                                                                                    Fetched 74.0 MB in 25s (2,926 kB/s)
+Reading package lists... 0%Reading package lists... 0%Reading package lists... 0%Reading package lists... 94%Reading package lists... 94%Reading package lists... 94%Reading package lists... 94%Reading package lists... 95%Reading package lists... 95%Reading package lists... 95%Reading package lists... 95%Reading package lists... 96%                             Building dependency tree... 0%Building dependency tree... 0%Building dependency tree... 0%Building dependency tree... 50%Building dependency tree... 50%                                Reading state information... 0%Reading state information... 0%                                [1m33 packages can be upgraded. Run 'apt list --upgradable' to see them.
+[0m                                                                                                                     ]0;kamod@Rana: ~/Secure_Web_Server_Project
+[0m[27m[24m[J[32m┌──([1m[32m[34mkamod㉿Rana[0m[34m[32m)-[[1m[32m[39m~/Secure_Web_Server_Project[0m[32m]
+└─[1m[32m[34m$[0m[34m[39m [K[?1h=[?2004hs[4ms[24m[4ms[24m[38;5;244mudo apt update[39m[14D[4ms[39m[4mu[24m[24m[36ms[24m[36mu[39m[36ms[36mu[36md[39m[39m[4ms[39m[4mu[39m[4md[24m[4md[39m[4mo[24m[4m[32ms[4m[32mu[4m[32md[4m[32mo[24m[39m[4m[32mo[4m[32m [24m[39m[4m[32mo[24m[39m[24m[39m [39m [39m [39m [39m [39m [39m [39m [39m [39m [39m [11D[38;5;244m apt update[39m[11D[4m[32md[24m[39m[24m[39m [39m [39m [39m [39m [39m [39m [39m [39m [39m [39m [39m [12D[39m[4ms[39m[4mu[39m[4md[24m[38;5;244mo apt update[39m[12D[4ms[4mu[24m[24m [39m [39m [39m [39m [39m [39m [39m [39m [39m [39m [39m [39m [13D[24m[36ms[24m[36mu[39m[38;5;244mdo apt update[39m[13D[36ms[36mu[36md[39m[39m[4ms[39m[4mu[39m[4md[24m[4md[39m[4mo[24m[4m[32ms[4m[32mu[4m[32md[4m[32mo[24m[39m[4m[32mo[4m[32m [24m[39m[4m[32mo[24m[39m[24m[39m [39ma[4ma[24m[4ma[39m[4mp[24m[4mp[39m[4mt[24m[24m[36ma[24m[36mp[24m[36mt[39m[36mt[36m [39m[36mt[39m[39m [39mu[39mp[39mg[39m [39m [39m rade -[32m-[39m[32m-[32my[39m[?1l>[?2004l
+Reading package lists... 0%Reading package lists... 100%                              Building dependency tree... 0%Building dependency tree... 0%Building dependency tree... 50%Building dependency tree... 50%                                Reading state information... 0%Reading state information... 0%                                Calculating upgrade... 0%Calculating upgrade... 10%                           The following packages were automatically installed and are no longer required:
+  libboost-chrono1.83.0t64  libboost-program-options1.83.0  libboost-thread1.83.0  libokular6core3
+Use 'sudo apt autoremove' to remove them.
+
+Upgrading:
+[32m  amd64-microcode                         kali-desktop-base   libgweather-4-0t64    python3-macholib
+  dconf-cli                               kali-themes         libgweather-4-common  python3-ruamel.yaml.clib
+  dconf-gsettings-backend                 kali-themes-common  libip4tc2             skipfish
+  dconf-service                           libatkmm-1.6-1v5    libip6tc2             sqv
+  gcr                                     libdconf1           libxtables12          tex-common
+  gir1.2-gweather-4.0                     libgck-1-0          powershell-empire     yelp-xsl
+  gnome-calculator                        libgcr-base-3-1     python3-altgraph
+  gnome-shell-extension-tiling-assistant  libgcr-ui-3-1       python3-celery
+  iptables                                libgupnp-1.6-0      python3-greenlet
+[0m
+Summary:
+  Upgrading: 33, Installing: 0, Removing: 0, Not Upgrading: 0
+  Download size: 35.5 MB
+  Space needed: 553 kB / 27.7 GB available
+
+[33m0% [Working][0m[33m0% [Waiting for headers][0m[33m0% [Waiting for headers][0m                        Get:1 http://kali.download/kali kali-rolling/main amd64 sqv amd64 1.3.0-4 [650 kB]
+[33m0% [1 sqv 0 B/650 kB 0%] [Waiting for headers][0m[33m                                              2% [Waiting for headers][0m[33m2% [Waiting for headers][0m[33m2% [Waiting for headers] [Waiting for headers][0m[33m2% [Waiting for headers] [Waiting for headers][0m[33m2% [Waiting for headers] [Waiting for headers][0m                                              Get:2 http://kali.download/kali kali-rolling/non-free-firmware amd64 amd64-microcode amd64 3.20251202.1 [441 kB]
+[33m2% [2 amd64-microcode 10.7 kB/441 kB 2%] [Waiting for headers][0m[33m                                                              4% [Waiting for headers][0m[33m4% [Waiting for headers][0m[33m4% [Waiting for headers] [Waiting for headers][0m                                              Get:3 http://kali.download/kali kali-rolling/main amd64 dconf-gsettings-backend amd64 0.49.0-3 [30.0 kB]
+[33m4% [3 dconf-gsettings-backend 30.0 kB/30.0 kB 100%] [Waiting for headers][0m[33m                                                                         4% [Waiting for headers] [Waiting for headers][0m                                              Get:4 http://kali.download/kali kali-rolling/main amd64 dconf-service amd64 0.49.0-3 [33.8 kB]
+[33m4% [4 dconf-service 33.8 kB/33.8 kB 100%] [Waiting for headers][0m[33m                                                               5% [Waiting for headers] [Waiting for headers][0m                                              Get:5 http://kali.download/kali kali-rolling/main amd64 dconf-cli amd64 0.49.0-3 [29.7 kB]
+[33m5% [Connecting to mirrors.esto.network] [5 dconf-cli 5,447 B/29.7 kB 18%] [Waiting for headers][0m[33m                                                                                               6% [Connecting to mirrors.esto.network] [Waiting for headers] [Waiting for headers][0m                                                                                   Get:7 http://kali.download/kali kali-rolling/main amd64 gcr amd64 3.41.2-6 [260 kB]
+[33m6% [Connecting to mirrors.esto.network (103.147.151.222)] [7 gcr 58.3 kB/260 kB 22%] [Waiting for headers][0m[33m                                                                                                          7% [Connecting to mirrors.esto.network (103.147.151.222)] [Waiting for headers] [Waiting for headers][0m                                                                                                     Get:8 http://kali.download/kali kali-rolling/main amd64 libgcr-ui-3-1 amd64 3.41.2-6 [133 kB]
+[33m7% [Connecting to mirrors.esto.network (103.147.151.222)] [8 libgcr-ui-3-1 6,905 B/133 kB 5%] [Waiting for headers][0m[33m                                                                                                                   8% [Connecting to mirrors.esto.network (103.147.151.222)] [Waiting for headers] [Waiting for headers][0m                                                                                                     Get:9 http://kali.download/kali kali-rolling/main amd64 libgcr-base-3-1 amd64 3.41.2-6 [200 kB]
+[33m8% [Connecting to mirrors.esto.network (103.147.151.222)] [9 libgcr-base-3-1 5,445 B/200 kB 3%] [Waiting for headers[0m[33m                                                                                                                    8% [Waiting for headers] [9 libgcr-base-3-1 135 kB/200 kB 67%] [Waiting for headers][0m[33m8% [Waiting for headers] [9 libgcr-base-3-1 135 kB/200 kB 67%] [Waiting for headers][0m[33m8% [Waiting for headers] [9 libgcr-base-3-1 135 kB/200 kB 67%] [Waiting for headers][0m[33m8% [Waiting for headers] [9 libgcr-base-3-1 200 kB/200 kB 100%] [Waiting for headers][0m                                                                                     Get:6 http://mirrors.esto.network/kali kali-rolling/main amd64 libdconf1 amd64 0.49.0-3 [43.7 kB]
+[33m8% [6 libdconf1 13.7 kB/43.7 kB 31%] [9 libgcr-base-3-1 200 kB/200 kB 100%] [Waiting for headers][0m[33m8% [6 libdconf1 13.7 kB/43.7 kB 31%] [9 libgcr-base-3-1 200 kB/200 kB 100%] [Waiting for headers][0m                                                                                                 Get:11 http://kali.download/kali kali-rolling/main amd64 libgweather-4-common all 4.4.4-4 [2,538 kB]
+[33m9% [6 libdconf1 13.7 kB/43.7 kB 31%] [11 libgweather-4-common 98.9 kB/2,538 kB 4%] [Waiting for headers][0m[33m                                                                                                        9% [6 libdconf1 42.9 kB/43.7 kB 98%] [11 libgweather-4-common 145 kB/2,538 kB 6%] [Waiting for headers][0m[33m                                                                                                       10% [6 libdconf1 42.9 kB/43.7 kB 98%] [11 libgweather-4-common 492 kB/2,538 kB 19%][0m[33m10% [6 libdconf1 42.9 kB/43.7 kB 98%] [11 libgweather-4-common 511 kB/2,538 kB 20%] [Waiting for headers][0m[33m                                                                                                         11% [11 libgweather-4-common 669 kB/2,538 kB 26%] [Waiting for headers][0m                                                                       Get:10 http://mirrors.esto.network/kali kali-rolling/main amd64 libgck-1-0 amd64 3.41.2-6 [77.1 kB]
+[33m12% [10 libgck-1-0 512 B/77.1 kB 1%] [11 libgweather-4-common 909 kB/2,538 kB 36%] [Waiting for headers][0m[33m12% [10 libgck-1-0 1,972 B/77.1 kB 3%] [11 libgweather-4-common 909 kB/2,538 kB 36%] [Waiting for headers][0m[33m12% [10 libgck-1-0 26.8 kB/77.1 kB 35%] [11 libgweather-4-common 1,231 kB/2,538 kB 49%] [Waiting for headers][0m[33m13% [10 libgck-1-0 75.0 kB/77.1 kB 97%] [11 libgweather-4-common 1,545 kB/2,538 kB 61%] [Waiting for headers][0m[33m13% [10 libgck-1-0 75.0 kB/77.1 kB 97%] [11 libgweather-4-common 1,598 kB/2,538 kB 63%] [Waiting for headers][0m[33m13% [10 libgck-1-0 75.0 kB/77.1 kB 97%] [11 libgweather-4-common 1,641 kB/2,538 kB 65%] [Waiting for headers][0m[33m                                                                                                             13% [10 libgck-1-0 75.0 kB/77.1 kB 97%] [11 libgweather-4-common 1,668 kB/2,538 kB 66%][0m                                                                                       Get:18 http://mirrors.esto.network/kali kali-rolling/main amd64 libip6tc2 amd64 1.8.11-4 [20.4 kB]
+[33m14% [18 libip6tc2 525 B/20.4 kB 3%] [11 libgweather-4-common 1,691 kB/2,538 kB 67%] [Waiting for headers][0m[33m                                                                                                         16% [11 libgweather-4-common 2,100 kB/2,538 kB 83%] [Waiting for headers][0m                                                                         Get:20 http://mirrors.esto.network/kali kali-rolling/main amd64 kali-themes all 2025.4.5 [43.3 kB]
+[33m16% [20 kali-themes 250 B/43.3 kB 1%] [11 libgweather-4-common 2,100 kB/2,538 kB 83%] [Waiting for headers][0m[33m16% [20 kali-themes 13.4 kB/43.3 kB 31%] [11 libgweather-4-common 2,147 kB/2,538 kB 85%] [Waiting for headers][0m[33m                                                                                                              16% [20 kali-themes 13.4 kB/43.3 kB 31%] [11 libgweather-4-common 2,163 kB/2,538 kB 85%][0m[33m                                                                                        17% [11 libgweather-4-common 2,329 kB/2,538 kB 92%][0m                                                   Get:24 http://mirrors.esto.network/kali kali-rolling/main amd64 libgupnp-1.6-0 amd64 1.6.9-4 [90.2 kB]
+[33m17% [24 libgupnp-1.6-0 7,920 B/90.2 kB 9%] [11 libgweather-4-common 2,329 kB/2,538 kB 92%][0m[33m                                                                                          18% [24 libgupnp-1.6-0 50.3 kB/90.2 kB 56%] [Waiting for headers][0m                                                                 Get:12 http://kali.download/kali kali-rolling/main amd64 libgweather-4-0t64 amd64 4.4.4-4 [318 kB]
+[33m18% [24 libgupnp-1.6-0 50.3 kB/90.2 kB 56%] [12 libgweather-4-0t64 3,594 B/318 kB 1%][0m[33m                                                                                     19% [Waiting for headers] [12 libgweather-4-0t64 218 kB/318 kB 69%][0m                                                                   Get:25 http://http.kali.org/kali kali-rolling/main amd64 python3-altgraph all 0.17.5+ds-1 [21.3 kB]
+[33m19% [25 python3-altgraph 437 B/21.3 kB 2%] [12 libgweather-4-0t64 218 kB/318 kB 69%][0m[33m                                                                                    20% [25 python3-altgraph 15.0 kB/21.3 kB 71%] [Waiting for headers][0m                                                                   Get:13 http://kali.download/kali kali-rolling/main amd64 gir1.2-gweather-4.0 amd64 4.4.4-4 [11.2 kB]
+[33m20% [25 python3-altgraph 15.0 kB/21.3 kB 71%] [13 gir1.2-gweather-4.0 5,070 B/11.2 kB 45%][0m[33m                                                                                          21% [13 gir1.2-gweather-4.0 9,450 B/11.2 kB 84%][0m                                                Get:27 http://mirrors.esto.network/kali kali-rolling/main amd64 powershell-empire all 6.2.1-0kali4 [19.6 MB]
+[33m21% [27 powershell-empire 0 B/19.6 MB 0%] [13 gir1.2-gweather-4.0 9,450 B/11.2 kB 84%][0m[33m                                                                                      21% [27 powershell-empire 4,892 B/19.6 MB 0%] [Waiting for headers][0m                                                                   Get:14 http://kali.download/kali kali-rolling/main amd64 gnome-calculator amd64 1:49.2-2 [1,154 kB]
+[33m22% [27 powershell-empire 4,892 B/19.6 MB 0%] [14 gnome-calculator 37.2 kB/1,154 kB 3%][0m                                                                                       Get:15 http://kali.download/kali kali-rolling/main amd64 gnome-shell-extension-tiling-assistant all 53-2 [117 kB]
+[33m25% [27 powershell-empire 278 kB/19.6 MB 1%] [15 gnome-shell-extension-tiling-assistant 5,111 B/117 kB 4%][0m[33m                                                                                                          26% [27 powershell-empire 309 kB/19.6 MB 2%] [Waiting for headers][0m                                                                  Get:16 http://kali.download/kali kali-rolling/main amd64 iptables amd64 1.8.11-4 [362 kB]
+[33m26% [27 powershell-empire 309 kB/19.6 MB 2%] [16 iptables 4,096 B/362 kB 1%][0m                                                                            Get:17 http://kali.download/kali kali-rolling/main amd64 libip4tc2 amd64 1.8.11-4 [20.2 kB]
+[33m28% [27 powershell-empire 406 kB/19.6 MB 2%] [17 libip4tc2 1,707 B/20.2 kB 8%][0m[33m                                                                              29% [27 powershell-empire 421 kB/19.6 MB 2%] [Waiting for headers][0m                                                                  Get:19 http://kali.download/kali kali-rolling/main amd64 libxtables12 amd64 1.8.11-4 [32.1 kB]
+[33m29% [27 powershell-empire 421 kB/19.6 MB 2%] [19 libxtables12 20.5 kB/32.1 kB 64%][0m                                                                                  Get:21 http://kali.download/kali kali-rolling/main amd64 kali-desktop-base all 2025.4.5 [21.1 kB]
+[33m29% [27 powershell-empire 433 kB/19.6 MB 2%] [21 kali-desktop-base 4,062 B/21.1 kB 19%][0m[33m                                                                                       30% [27 powershell-empire 439 kB/19.6 MB 2%] [Waiting for headers][0m                                                                  Get:22 http://kali.download/kali kali-rolling/main amd64 kali-themes-common all 2025.4.5 [8,005 kB]
+[33m30% [27 powershell-empire 439 kB/19.6 MB 2%] [22 kali-themes-common 2,969 B/8,005 kB 0%][0m[33m34% [27 powershell-empire 948 kB/19.6 MB 5%] [22 kali-themes-common 1,476 kB/8,005 kB 18%][0m[33m39% [27 powershell-empire 1,593 kB/19.6 MB 8%] [22 kali-themes-common 2,796 kB/8,005 kB 35%][0m[33m43% [27 powershell-empire 2,465 kB/19.6 MB 13%] [22 kali-themes-common 3,884 kB/8,005 kB 49%][0m[33m47% [27 powershell-empire 3,395 kB/19.6 MB 17%] [22 kali-themes-common 4,860 kB/8,005 kB 61%][0m[33m52% [27 powershell-empire 4,509 kB/19.6 MB 23%] [22 kali-themes-common 5,719 kB/8,005 kB 71%][0m[33m56% [27 powershell-empire 5,737 kB/19.6 MB 29%] [22 kali-themes-common 6,469 kB/8,005 kB 81%][0m[33m61% [27 powershell-empire 7,065 kB/19.6 MB 36%] [22 kali-themes-common 7,118 kB/8,005 kB 89%]          3,409 kB/s 4s[0m[33m65% [27 powershell-empire 8,474 kB/19.6 MB 43%] [22 kali-themes-common 7,690 kB/8,005 kB 96%]          3,409 kB/s 3s[0m[33m69% [27 powershell-empire 9,407 kB/19.6 MB 48%]                                                        3,409 kB/s 3s[0m                                                                                                                    Get:23 http://kali.download/kali kali-rolling/main amd64 libatkmm-1.6-1v5 amd64 2.28.4-2 [82.6 kB]
+[33m69% [27 powershell-empire 9,407 kB/19.6 MB 48%] [23 libatkmm-1.6-1v5 58.3 kB/82.6 kB 71%]              3,409 kB/s 3s[0m                                                                                                                    Get:26 http://http.kali.org/kali kali-rolling/main amd64 python3-macholib all 1.16.4+ds-1 [35.3 kB]
+[33m70% [27 powershell-empire 9,485 kB/19.6 MB 48%] [26 python3-macholib 4,530 B/35.3 kB 13%]              3,409 kB/s 3s[0m                                                                                                                    Get:28 http://kali.download/kali kali-rolling/main amd64 python3-celery all 5.5.3-4 [340 kB]
+[33m71% [27 powershell-empire 9,574 kB/19.6 MB 49%] [28 python3-celery 6,799 B/340 kB 2%]                  3,409 kB/s 3s[0m                                                                                                                    Get:29 http://kali.download/kali kali-rolling/main amd64 python3-greenlet amd64 3.2.4-3 [189 kB]
+[33m74% [27 powershell-empire 10.6 MB/19.6 MB 54%] [29 python3-greenlet 1,748 B/189 kB 1%]                 3,409 kB/s 2s[0m[33m77% [27 powershell-empire 11.2 MB/19.6 MB 57%]                                                         3,409 kB/s 2s[0m                                                                                                                    Get:30 http://http.kali.org/kali kali-rolling/main amd64 python3-ruamel.yaml.clib amd64 0.2.15+ds-1 [181 kB]
+[33m77% [27 powershell-empire 11.2 MB/19.6 MB 57%] [30 python3-ruamel.yaml.clib 2,621 B/181 kB 1%]         3,409 kB/s 2s[0m                                                                                                                    Get:31 http://kali.download/kali kali-rolling/main amd64 skipfish amd64 2.10b-2kali8 [211 kB]
+[33m79% [27 powershell-empire 11.8 MB/19.6 MB 60%] [31 skipfish 3,750 B/211 kB 2%]                         3,409 kB/s 2s[0m[33m82% [27 powershell-empire 12.6 MB/19.6 MB 64%]                                                         3,409 kB/s 2s[0m                                                                                                                    Get:32 http://kali.download/kali kali-rolling/main amd64 tex-common all 6.20 [29.7 kB]
+[33m82% [27 powershell-empire 12.6 MB/19.6 MB 64%] [32 tex-common 1,322 B/29.7 kB 4%]                      3,409 kB/s 2s[0m                                                                                                                    Get:33 http://kali.download/kali kali-rolling/main amd64 yelp-xsl all 49.0-2 [206 kB]
+[33m83% [27 powershell-empire 12.7 MB/19.6 MB 65%] [33 yelp-xsl 467 B/206 kB 0%]                           3,409 kB/s 2s[0m[33m86% [27 powershell-empire 13.6 MB/19.6 MB 69%]                                                         3,409 kB/s 1s[0m[33m90% [27 powershell-empire 15.5 MB/19.6 MB 79%]                                                         3,409 kB/s 1s[0m[33m95% [27 powershell-empire 17.5 MB/19.6 MB 89%]                                                         3,409 kB/s 0s[0m[33m99% [27 powershell-empire 19.5 MB/19.6 MB 100%]                                                        3,409 kB/s 0s[0m[33m100% [Working]                                                                                         3,409 kB/s 0s[0m                                                                                                                    Fetched 35.5 MB in 10s (3,592 kB/s)
+Extracting templates from packages: 90%Extracting templates from packages: 100%
+
+7[0;43r8[1A(Reading database ... (Reading database ... 5%(Reading database ... 10%(Reading database ... 15%(Reading database ... 20%(Reading database ... 25%(Reading database ... 30%(Reading database ... 35%(Reading database ... 40%(Reading database ... 45%(Reading database ... 50%(Reading database ... 55%(Reading database ... 60%(Reading database ... 65%(Reading database ... 70%(Reading database ... 75%(Reading database ... 80%(Reading database ... 85%(Reading database ... 90%(Reading database ... 95%(Reading database ... 100%(Reading database ... 578949 files and directories currently installed.)
+Preparing to unpack .../archives/sqv_1.3.0-4_amd64.deb ...
+7[44;0f[42m[30mProgress: [  0%][49m[39m [                                                                                               ] 8Unpacking sqv (1.3.0-4) over (1.3.0-3+b1) ...
+7[44;0f[42m[30mProgress: [  2%][49m[39m [█▍                                                                                             ] 8Setting up sqv (1.3.0-4) ...
+7[44;0f[42m[30mProgress: [  2%][49m[39m [██▏                                                                                            ] 87[44;0f[42m[30mProgress: [  3%][49m[39m [██▊                                                                                            ] 8(Reading database ... (Reading database ... 5%(Reading database ... 10%(Reading database ... 15%(Reading database ... 20%(Reading database ... 25%(Reading database ... 30%(Reading database ... 35%(Reading database ... 40%(Reading database ... 45%(Reading database ... 50%(Reading database ... 55%(Reading database ... 60%(Reading database ... 65%(Reading database ... 70%(Reading database ... 75%(Reading database ... 80%(Reading database ... 85%(Reading database ... 90%(Reading database ... 95%(Reading database ... 100%(Reading database ... 578947 files and directories currently installed.)
+Preparing to unpack .../00-amd64-microcode_3.20251202.1_amd64.deb ...
+Unpacking amd64-microcode (3.20251202.1) over (3.20250311.1) ...
+7[44;0f[42m[30mProgress: [  5%][49m[39m [████▎                                                                                          ] 8Preparing to unpack .../01-dconf-gsettings-backend_0.49.0-3_amd64.deb ...
+7[44;0f[42m[30mProgress: [  5%][49m[39m [█████                                                                                          ] 8Unpacking dconf-gsettings-backend:amd64 (0.49.0-3) over (0.49.0-2) ...
+Preparing to unpack .../02-dconf-service_0.49.0-3_amd64.deb ...
+7[44;0f[42m[30mProgress: [  7%][49m[39m [██████▎                                                                                        ] 8Unpacking dconf-service (0.49.0-3) over (0.49.0-2) ...
+7[44;0f[42m[30mProgress: [  7%][49m[39m [███████                                                                                        ] 8Preparing to unpack .../03-dconf-cli_0.49.0-3_amd64.deb ...
+7[44;0f[42m[30mProgress: [  8%][49m[39m [███████▋                                                                                       ] 8Unpacking dconf-cli (0.49.0-3) over (0.49.0-2) ...
+Preparing to unpack .../04-libdconf1_0.49.0-3_amd64.deb ...
+7[44;0f[42m[30mProgress: [ 10%][49m[39m [█████████▏                                                                                     ] 8Unpacking libdconf1:amd64 (0.49.0-3) over (0.49.0-2) ...
+7[44;0f[42m[30mProgress: [ 10%][49m[39m [█████████▊                                                                                     ] 8Preparing to unpack .../05-gcr_3.41.2-6_amd64.deb ...
+7[44;0f[42m[30mProgress: [ 11%][49m[39m [██████████▌                                                                                    ] 8Unpacking gcr (3.41.2-6) over (3.41.2-5) ...
+Preparing to unpack .../06-libgcr-ui-3-1_3.41.2-6_amd64.deb ...
+7[44;0f[42m[30mProgress: [ 13%][49m[39m [███████████▉                                                                                   ] 8Unpacking libgcr-ui-3-1:amd64 (3.41.2-6) over (3.41.2-5) ...
+7[44;0f[42m[30mProgress: [ 13%][49m[39m [████████████▋                                                                                  ] 8Preparing to unpack .../07-libgcr-base-3-1_3.41.2-6_amd64.deb ...
+7[44;0f[42m[30mProgress: [ 14%][49m[39m [█████████████▎                                                                                 ] 8Unpacking libgcr-base-3-1:amd64 (3.41.2-6) over (3.41.2-5) ...
+Preparing to unpack .../08-libgck-1-0_3.41.2-6_amd64.deb ...
+7[44;0f[42m[30mProgress: [ 16%][49m[39m [██████████████▊                                                                                ] 8Unpacking libgck-1-0:amd64 (3.41.2-6) over (3.41.2-5) ...
+7[44;0f[42m[30mProgress: [ 16%][49m[39m [███████████████▍                                                                               ] 8Preparing to unpack .../09-libgweather-4-common_4.4.4-4_all.deb ...
+7[44;0f[42m[30mProgress: [ 17%][49m[39m [████████████████▏                                                                              ] 8Unpacking libgweather-4-common (4.4.4-4) over (4.4.4-3) ...
+Preparing to unpack .../10-libgweather-4-0t64_4.4.4-4_amd64.deb ...
+7[44;0f[42m[30mProgress: [ 19%][49m[39m [█████████████████▌                                                                             ] 8Unpacking libgweather-4-0t64:amd64 (4.4.4-4) over (4.4.4-3) ...
+7[44;0f[42m[30mProgress: [ 19%][49m[39m [██████████████████▎                                                                            ] 8Preparing to unpack .../11-gir1.2-gweather-4.0_4.4.4-4_amd64.deb ...
+7[44;0f[42m[30mProgress: [ 20%][49m[39m [███████████████████                                                                            ] 8Unpacking gir1.2-gweather-4.0:amd64 (4.4.4-4) over (4.4.4-3) ...
+Preparing to unpack .../12-gnome-calculator_1%3a49.2-2_amd64.deb ...
+7[44;0f[42m[30mProgress: [ 21%][49m[39m [████████████████████▍                                                                          ] 8Unpacking gnome-calculator (1:49.2-2) over (1:49.2-1) ...
+7[44;0f[42m[30mProgress: [ 22%][49m[39m [█████████████████████                                                                          ] 8Preparing to unpack .../13-gnome-shell-extension-tiling-assistant_53-2_all.deb ...
+Unpacking gnome-shell-extension-tiling-assistant (53-2) over (53-1) ...
+7[44;0f[42m[30mProgress: [ 24%][49m[39m [██████████████████████▌                                                                        ] 8Preparing to unpack .../14-iptables_1.8.11-4_amd64.deb ...
+7[44;0f[42m[30mProgress: [ 24%][49m[39m [███████████████████████▏                                                                       ] 8Unpacking iptables (1.8.11-4) over (1.8.11-2) ...
+7[44;0f[42m[30mProgress: [ 25%][49m[39m [███████████████████████▉                                                                       ] 8Preparing to unpack .../15-libip4tc2_1.8.11-4_amd64.deb ...
+Unpacking libip4tc2:amd64 (1.8.11-4) over (1.8.11-2) ...
+7[44;0f[42m[30mProgress: [ 27%][49m[39m [█████████████████████████▎                                                                     ] 8Preparing to unpack .../16-libip6tc2_1.8.11-4_amd64.deb ...
+7[44;0f[42m[30mProgress: [ 27%][49m[39m [██████████████████████████                                                                     ] 8Unpacking libip6tc2:amd64 (1.8.11-4) over (1.8.11-2) ...
+7[44;0f[42m[30mProgress: [ 28%][49m[39m [██████████████████████████▋                                                                    ] 8Preparing to unpack .../17-libxtables12_1.8.11-4_amd64.deb ...
+Unpacking libxtables12:amd64 (1.8.11-4) over (1.8.11-2) ...
+7[44;0f[42m[30mProgress: [ 30%][49m[39m [████████████████████████████▏                                                                  ] 8Preparing to unpack .../18-kali-themes_2025.4.5_all.deb ...
+7[44;0f[42m[30mProgress: [ 30%][49m[39m [████████████████████████████▊                                                                  ] 8Unpacking kali-themes (2025.4.5) over (2025.4.4) ...
+7[44;0f[42m[30mProgress: [ 31%][49m[39m [█████████████████████████████▌                                                                 ] 8Preparing to unpack .../19-kali-desktop-base_2025.4.5_all.deb ...
+Unpacking kali-desktop-base (2025.4.5) over (2025.4.4) ...
+7[44;0f[42m[30mProgress: [ 33%][49m[39m [██████████████████████████████▉                                                                ] 8Preparing to unpack .../20-kali-themes-common_2025.4.5_all.deb ...
+7[44;0f[42m[30mProgress: [ 33%][49m[39m [███████████████████████████████▋                                                               ] 8Unpacking kali-themes-common (2025.4.5) over (2025.4.4) ...
+7[44;0f[42m[30mProgress: [ 34%][49m[39m [████████████████████████████████▎                                                              ] 8Preparing to unpack .../21-libatkmm-1.6-1v5_2.28.4-2_amd64.deb ...
+Unpacking libatkmm-1.6-1v5:amd64 (2.28.4-2) over (2.28.4-1+b2) ...
+7[44;0f[42m[30mProgress: [ 36%][49m[39m [█████████████████████████████████▊                                                             ] 8Preparing to unpack .../22-libgupnp-1.6-0_1.6.9-4_amd64.deb ...
+7[44;0f[42m[30mProgress: [ 36%][49m[39m [██████████████████████████████████▍                                                            ] 8Unpacking libgupnp-1.6-0:amd64 (1.6.9-4) over (1.6.9-3) ...
+7[44;0f[42m[30mProgress: [ 37%][49m[39m [███████████████████████████████████▏                                                           ] 8Preparing to unpack .../23-python3-altgraph_0.17.5+ds-1_all.deb ...
+Unpacking python3-altgraph (0.17.5+ds-1) over (0.17.4+ds-4) ...
+7[44;0f[42m[30mProgress: [ 39%][49m[39m [████████████████████████████████████▌                                                          ] 8Preparing to unpack .../24-python3-macholib_1.16.4+ds-1_all.deb ...
+7[44;0f[42m[30mProgress: [ 39%][49m[39m [█████████████████████████████████████▎                                                         ] 8Unpacking python3-macholib (1.16.4+ds-1) over (1.16.3+ds-3) ...
+7[44;0f[42m[30mProgress: [ 40%][49m[39m [██████████████████████████████████████                                                         ] 8Preparing to unpack .../25-powershell-empire_6.2.1-0kali4_all.deb ...
+Unpacking powershell-empire (6.2.1-0kali4) over (6.2.1-0kali3) ...
+7[44;0f[42m[30mProgress: [ 41%][49m[39m [███████████████████████████████████████▍                                                       ] 8Preparing to unpack .../26-python3-celery_5.5.3-4_all.deb ...
+7[44;0f[42m[30mProgress: [ 42%][49m[39m [████████████████████████████████████████                                                       ] 8Unpacking python3-celery (5.5.3-4) over (5.5.3-3) ...
+Preparing to unpack .../27-python3-greenlet_3.2.4-3_amd64.deb ...
+7[44;0f[42m[30mProgress: [ 44%][49m[39m [█████████████████████████████████████████▌                                                     ] 8Unpacking python3-greenlet (3.2.4-3) over (3.2.4-2+b1) ...
+7[44;0f[42m[30mProgress: [ 44%][49m[39m [██████████████████████████████████████████▏                                                    ] 8Preparing to unpack .../28-python3-ruamel.yaml.clib_0.2.15+ds-1_amd64.deb ...
+7[44;0f[42m[30mProgress: [ 45%][49m[39m [██████████████████████████████████████████▉                                                    ] 8Unpacking python3-ruamel.yaml.clib (0.2.15+ds-1) over (0.2.12+ds-1+b1) ...
+Preparing to unpack .../29-skipfish_2.10b-2kali8_amd64.deb ...
+7[44;0f[42m[30mProgress: [ 47%][49m[39m [████████████████████████████████████████████▎                                                  ] 8Unpacking skipfish (2.10b-2kali8) over (2.10b-2kali7+b1) ...
+7[44;0f[42m[30mProgress: [ 47%][49m[39m [█████████████████████████████████████████████                                                  ] 8Preparing to unpack .../30-tex-common_6.20_all.deb ...
+7[44;0f[42m[30mProgress: [ 48%][49m[39m [█████████████████████████████████████████████▋                                                 ] 8Unpacking tex-common (6.20) over (6.19) ...
+Preparing to unpack .../31-yelp-xsl_49.0-2_all.deb ...
+7[44;0f[42m[30mProgress: [ 50%][49m[39m [███████████████████████████████████████████████▏                                               ] 8Unpacking yelp-xsl (49.0-2) over (49.0-1) ...
+7[44;0f[42m[30mProgress: [ 50%][49m[39m [███████████████████████████████████████████████▊                                               ] 8Setting up libip4tc2:amd64 (1.8.11-4) ...
+7[44;0f[42m[30mProgress: [ 51%][49m[39m [████████████████████████████████████████████████▌                                              ] 8Setting up python3-celery (5.5.3-4) ...
+7[44;0f[42m[30mProgress: [ 53%][49m[39m [█████████████████████████████████████████████████▉                                             ] 87[44;0f[42m[30mProgress: [ 53%][49m[39m [██████████████████████████████████████████████████▋                                            ] 8Setting up libip6tc2:amd64 (1.8.11-4) ...
+7[44;0f[42m[30mProgress: [ 54%][49m[39m [███████████████████████████████████████████████████▎                                           ] 8Setting up python3-ruamel.yaml.clib (0.2.15+ds-1) ...
+7[44;0f[42m[30mProgress: [ 56%][49m[39m [████████████████████████████████████████████████████▊                                          ] 87[44;0f[42m[30mProgress: [ 56%][49m[39m [█████████████████████████████████████████████████████▍                                         ] 8Setting up libgupnp-1.6-0:amd64 (1.6.9-4) ...
+7[44;0f[42m[30mProgress: [ 57%][49m[39m [██████████████████████████████████████████████████████▏                                        ] 8Setting up amd64-microcode (3.20251202.1) ...
+7[44;0f[42m[30mProgress: [ 59%][49m[39m [███████████████████████████████████████████████████████▌                                       ] 8amd64-microcode: microcode will be updated at next boot
+7[44;0f[42m[30mProgress: [ 59%][49m[39m [████████████████████████████████████████████████████████▎                                      ] 8Setting up libdconf1:amd64 (0.49.0-3) ...
+7[44;0f[42m[30mProgress: [ 60%][49m[39m [█████████████████████████████████████████████████████████                                      ] 8Setting up tex-common (6.20) ...
+7[44;0f[42m[30mProgress: [ 61%][49m[39m [██████████████████████████████████████████████████████████▍                                    ] 8Running mktexlsr. This may take some time... done.
+Running updmap-sys. This may take some time... done.
+Running mktexlsr /var/lib/texmf ... done.
+Building format(s) --all.
+	This may take some time... done.
+7[44;0f[42m[30mProgress: [ 62%][49m[39m [███████████████████████████████████████████████████████████                                    ] 8Setting up python3-greenlet (3.2.4-3) ...
+7[44;0f[42m[30mProgress: [ 64%][49m[39m [████████████████████████████████████████████████████████████▌                                  ] 8Setting up libxtables12:amd64 (1.8.11-4) ...
+7[44;0f[42m[30mProgress: [ 64%][49m[39m [█████████████████████████████████████████████████████████████▏                                 ] 87[44;0f[42m[30mProgress: [ 65%][49m[39m [█████████████████████████████████████████████████████████████▉                                 ] 8Setting up skipfish (2.10b-2kali8) ...
+7[44;0f[42m[30mProgress: [ 67%][49m[39m [███████████████████████████████████████████████████████████████▎                               ] 8Setting up python3-altgraph (0.17.5+ds-1) ...
+7[44;0f[42m[30mProgress: [ 67%][49m[39m [████████████████████████████████████████████████████████████████                               ] 87[44;0f[42m[30mProgress: [ 68%][49m[39m [████████████████████████████████████████████████████████████████▋                              ] 8Setting up kali-themes-common (2025.4.5) ...
+7[44;0f[42m[30mProgress: [ 70%][49m[39m [██████████████████████████████████████████████████████████████████▏                            ] 8Setting up libatkmm-1.6-1v5:amd64 (2.28.4-2) ...
+7[44;0f[42m[30mProgress: [ 70%][49m[39m [██████████████████████████████████████████████████████████████████▊                            ] 87[44;0f[42m[30mProgress: [ 71%][49m[39m [███████████████████████████████████████████████████████████████████▌                           ] 8Setting up kali-desktop-base (2025.4.5) ...
+No grub-efi* package found, using 4/3 as default grub background ratio
+Generating grub configuration file ...
+Found theme: /boot/grub/themes/kali/theme.txt
+Found background image: /usr/share/images/desktop-base/desktop-grub.png
+Found linux image: /boot/vmlinuz-6.17.10+kali-amd64
+Found initrd image: /boot/initrd.img-6.17.10+kali-amd64
+Found linux image: /boot/vmlinuz-6.16.8+kali-amd64
+Found initrd image: /boot/initrd.img-6.16.8+kali-amd64
+Warning: os-prober will not be executed to detect other bootable partitions.
+Systems on them will not be added to the GRUB boot configuration.
+Check GRUB_DISABLE_OS_PROBER documentation entry.
+Adding boot menu entry for UEFI Firmware Settings ...
+done
+update-initramfs: deferring update (trigger activated)
+7[44;0f[42m[30mProgress: [ 73%][49m[39m [████████████████████████████████████████████████████████████████████▉                          ] 8Setting up libgck-1-0:amd64 (3.41.2-6) ...
+7[44;0f[42m[30mProgress: [ 73%][49m[39m [█████████████████████████████████████████████████████████████████████▋                         ] 87[44;0f[42m[30mProgress: [ 74%][49m[39m [██████████████████████████████████████████████████████████████████████▎                        ] 8Setting up libgcr-base-3-1:amd64 (3.41.2-6) ...
+7[44;0f[42m[30mProgress: [ 76%][49m[39m [███████████████████████████████████████████████████████████████████████▊                       ] 8Setting up yelp-xsl (49.0-2) ...
+7[44;0f[42m[30mProgress: [ 76%][49m[39m [████████████████████████████████████████████████████████████████████████▍                      ] 87[44;0f[42m[30mProgress: [ 77%][49m[39m [█████████████████████████████████████████████████████████████████████████▏                     ] 8Setting up libgcr-ui-3-1:amd64 (3.41.2-6) ...
+7[44;0f[42m[30mProgress: [ 79%][49m[39m [██████████████████████████████████████████████████████████████████████████▌                    ] 8Setting up dconf-cli (0.49.0-3) ...
+7[44;0f[42m[30mProgress: [ 79%][49m[39m [███████████████████████████████████████████████████████████████████████████▎                   ] 87[44;0f[42m[30mProgress: [ 80%][49m[39m [████████████████████████████████████████████████████████████████████████████                   ] 8Setting up iptables (1.8.11-4) ...
+7[44;0f[42m[30mProgress: [ 81%][49m[39m [█████████████████████████████████████████████████████████████████████████████▍                 ] 8Setting up dconf-service (0.49.0-3) ...
+7[44;0f[42m[30mProgress: [ 82%][49m[39m [██████████████████████████████████████████████████████████████████████████████                 ] 8Setting up python3-macholib (1.16.4+ds-1) ...
+7[44;0f[42m[30mProgress: [ 84%][49m[39m [███████████████████████████████████████████████████████████████████████████████▌               ] 87[44;0f[42m[30mProgress: [ 84%][49m[39m [████████████████████████████████████████████████████████████████████████████████▏              ] 8Setting up dconf-gsettings-backend:amd64 (0.49.0-3) ...
+7[44;0f[42m[30mProgress: [ 85%][49m[39m [████████████████████████████████████████████████████████████████████████████████▉              ] 8Setting up powershell-empire (6.2.1-0kali4) ...
+7[44;0f[42m[30mProgress: [ 87%][49m[39m [██████████████████████████████████████████████████████████████████████████████████▎            ] 87[44;0f[42m[30mProgress: [ 87%][49m[39m [███████████████████████████████████████████████████████████████████████████████████            ] 8Setting up kali-themes (2025.4.5) ...
+7[44;0f[42m[30mProgress: [ 88%][49m[39m [███████████████████████████████████████████████████████████████████████████████████▋           ] 8Leaving 'diversion of /usr/share/backgrounds/xfce/xfce-x.svg to /usr/share/backgrounds/xfce/xfce-x.svg.original by kali-themes'
+'/usr/share/backgrounds/xfce/xfce-x.svg' -> '/usr/share/backgrounds/kali-16x9/default'
+firefox-esr package found, replacing default-browser in xfce4-panel
+No grub-efi* package found, using 4/3 as default grub background ratio
+Generating grub configuration file ...
+Found theme: /boot/grub/themes/kali/theme.txt
+Found background image: /usr/share/images/desktop-base/desktop-grub.png
+Found linux image: /boot/vmlinuz-6.17.10+kali-amd64
+Found initrd image: /boot/initrd.img-6.17.10+kali-amd64
+Found linux image: /boot/vmlinuz-6.16.8+kali-amd64
+Found initrd image: /boot/initrd.img-6.16.8+kali-amd64
+Warning: os-prober will not be executed to detect other bootable partitions.
+Systems on them will not be added to the GRUB boot configuration.
+Check GRUB_DISABLE_OS_PROBER documentation entry.
+Adding boot menu entry for UEFI Firmware Settings ...
+done
+update-initramfs: deferring update (trigger activated)
+Setting up gcr (3.41.2-6) ...
+Setting up gnome-shell-extension-tiling-assistant (53-2) ...
+7[44;0f[42m[30mProgress: [ 90%][49m[39m [█████████████████████████████████████████████████████████████████████████████████████▏         ] 8Setting up libgweather-4-common (4.4.4-4) ...
+7[44;0f[42m[30mProgress: [ 90%][49m[39m [█████████████████████████████████████████████████████████████████████████████████████▊         ] 8Setting up gnome-calculator (1:49.2-2) ...
+7[44;0f[42m[30mProgress: [ 91%][49m[39m [██████████████████████████████████████████████████████████████████████████████████████▌        ] 8Processing triggers for man-db (2.13.1-1) ...
+Processing triggers for libglib2.0-0t64:amd64 (2.86.2-1) ...
+7[44;0f[42m[30mProgress: [ 93%][49m[39m [███████████████████████████████████████████████████████████████████████████████████████▉       ] 87[44;0f[42m[30mProgress: [ 93%][49m[39m [████████████████████████████████████████████████████████████████████████████████████████▋      ] 87[44;0f[42m[30mProgress: [ 94%][49m[39m [█████████████████████████████████████████████████████████████████████████████████████████▎     ] 87[44;0f[42m[30mProgress: [ 96%][49m[39m [██████████████████████████████████████████████████████████████████████████████████████████▊    ] 87[44;0f[42m[30mProgress: [ 96%][49m[39m [███████████████████████████████████████████████████████████████████████████████████████████▍   ] 8Processing triggers for shared-mime-info (2.4-5+b3) ...
+Setting up libgweather-4-0t64:amd64 (4.4.4-4) ...
+7[44;0f[42m[30mProgress: [ 97%][49m[39m [████████████████████████████████████████████████████████████████████████████████████████████▏  ] 8Processing triggers for kali-menu (2025.4.3) ...
+Processing triggers for desktop-file-utils (0.28-1) ...
+Processing triggers for hicolor-icon-theme (0.18-2) ...
+Processing triggers for gnome-menus (3.38.1-1) ...
+Processing triggers for libc-bin (2.41-12) ...
+Setting up gir1.2-gweather-4.0:amd64 (4.4.4-4) ...
+7[44;0f[42m[30mProgress: [ 99%][49m[39m [█████████████████████████████████████████████████████████████████████████████████████████████▌ ] 87[44;0f[42m[30mProgress: [ 99%][49m[39m [██████████████████████████████████████████████████████████████████████████████████████████████▎] 8Processing triggers for initramfs-tools (0.150) ...
+update-initramfs: Generating /boot/initrd.img-6.17.10+kali-amd64
+ 
+7[0;44r8[1A[J                                                                                                                     ]0;kamod@Rana: ~/Secure_Web_Server_Project
+[0m[27m[24m[J[32m┌──([1m[32m[34mkamod㉿Rana[0m[34m[32m)-[[1m[32m[39m~/Secure_Web_Server_Project[0m[32m]
+└─[1m[32m[34m$[0m[34m[39m [K[?1h=[?2004hs[4ms[24m[4ms[24m[38;5;244mudo apt upgrade -y[39m[18D[4ms[39m[4mu[24m[24m[36ms[24m[36mu[39m[36ms[36mu[36md[39m[39m[4ms[39m[4mu[39m[4md[24m[4md[39m[4mo[24m[4m[32ms[4m[32mu[4m[32md[4m[32mo[24m[39m[4m[32mo[4m[32m [24m[39m[4m[32mo[24m[39m[24m[39m [39ma[4ma[24m[4ma[39m[4mp[24m[4mp[39m[4mt[24m[24m[36ma[24m[36mp[24m[36mt[39m[36mt[36m [39m[36mt[39m[39m [39mi[39m [39m [39m [39m [39m [39m [39m [39m [39m [9Dnstall nginx -[32m-[39m[32m-[32my[39m[?1l>[?2004l
+Reading package lists... 0%Reading package lists... 100%                              Building dependency tree... 0%Building dependency tree... 0%Building dependency tree... 50%Building dependency tree... 50%                                Reading state information... 0%Reading state information... 0%                                nginx is already the newest version (1.28.0-6).
+Solving dependencies... 0%Solving dependencies... 10%                            The following packages were automatically installed and are no longer required:
+  libboost-chrono1.83.0t64  libboost-program-options1.83.0  libboost-thread1.83.0  libokular6core3
+Use 'sudo apt autoremove' to remove them.
+
+Summary:
+  Upgrading: 0, Installing: 0, Removing: 0, Not Upgrading: 0
+                                                                                                                     ]0;kamod@Rana: ~/Secure_Web_Server_Project
+[0m[27m[24m[J[32m┌──([1m[32m[34mkamod㉿Rana[0m[34m[32m)-[[1m[32m[39m~/Secure_Web_Server_Project[0m[32m]
+└─[1m[32m[34m$[0m[34m[39m [K[?1h=[?2004hs[4ms[24m[4ms[24m[38;5;244mudo apt install nginx -y[39m[24D[4ms[39m[4mu[24m[24m[36ms[24m[36mu[39m[36ms[36mu[36md[39m[39m[4ms[39m[4mu[39m[4md[24m[4md[39m[4mo[24m[4m[32ms[4m[32mu[4m[32md[4m[32mo[24m[39m[4m[32mo[4m[32m [24m[39m[4m[32mo[24m[39m[24m[39m [39ms[39m [39m [39m [39m [39m [39m [39m [39m [39m [39m [39m [39m [39m [39m [39m [39m [39m [39m [39m [19D[4ms[24m[4ms[4my[24m[4my[4ms[24m[4ms[4mt[24m[4mt[4me[24m[4me[4mm[24m[4mm[4mc[24m[4mc[4mt[24m[4mt[4ml[24m[9D[24m[36ms[24m[36my[24m[36ms[24m[36mt[24m[36me[24m[36mm[24m[36mc[24m[36mt[24m[36ml[39m[36ml[36m [39m[36ml[39m[39m enable -[32m-[39m[32m-[32m-[39m[32m-[32mn[39m[32mn[32mo[39m[32mo[32mw[39m[32mw[32m [39m[32mw[39m[39m nginx[?1l>[?2004l
+Synchronizing state of nginx.service with SysV service script with /usr/lib/systemd/systemd-sysv-install.
+Executing: /usr/lib/systemd/systemd-sysv-install enable nginx
+                                                                                                                     ]0;kamod@Rana: ~/Secure_Web_Server_Project
+[0m[27m[24m[J[32m┌──([1m[32m[34mkamod㉿Rana[0m[34m[32m)-[[1m[32m[39m~/Secure_Web_Server_Project[0m[32m]
+└─[1m[32m[34m$[0m[34m[39m [K[?1h=[?2004hs[4ms[24m[4ms[24m[38;5;244mudo systemctl enable --now nginx[39m[32D[4ms[39m[4mu[24m[24m[36ms[24m[36mu[39m[36ms[36mu[36md[39m[39m[4ms[39m[4mu[39m[4md[24m[4md[39m[4mo[24m[4m[32ms[4m[32mu[4m[32md[4m[32mo[24m[39m[4m[32mo[4m[32m [24m[39m[4m[32mo[24m[39m[24m[39m [39ms[4ms[24m[4ms[39m[4my[24m[4my[39m[4ms[24m[4ms[39m[4mt[24m[4mt[39m[4me[24m[4me[39m[4mm[24m[4mm[39m[4mc[24m[4mc[39m[4mt[24m[4mt[39m[4ml[24m[9D[24m[36ms[24m[36my[24m[36ms[24m[36mt[24m[36me[24m[36mm[24m[36mc[24m[36mt[24m[36ml[39m[36ml[36m [39m[36ml[39m[39m [39ms[39m [39m [39m [39m [39m [39m [39m [39m [39m [39m [39m [39m [39m [39m [39m [39m [39m [17D[1ms[0m[1ms[1mt[0m[0ms[0mtatus nginx[?1l>[?2004l
+[?1h=[0;1;32m●[0m nginx.service - A high performance web server and a reverse proxy server[m
+     Loaded: loaded (]8;;file://Rana/usr/lib/systemd/system/nginx.service\/usr/lib/systemd/system/nginx.service]8;;\; [0;1;32menabled[0m; preset: [0;1;38:5:185mdisabled[0m)[m]8;;\
+     Active: [0;1;32mactive (running)[0m since Mon 2025-12-15 20:00:14 IST; 23min ago[m
+ Invocation: 936e8ead14a344fd8ecc842abaf35434[m
+       Docs: ]8;;man:nginx(8)\man:nginx(8)]8;;\[m]8;;\
+   Main PID: 6068 (nginx)[m
+      Tasks: 6[0;38;5;245m (limit: 5095)[0m[m
+     Memory: 6.8M (peak: 8M)[m
+        CPU: 89ms[m
+     CGroup: /system.slice/nginx.service[m
+             ├─[0;38;5;245m6068 "nginx: master process /usr/sbin/nginx -g daemon on; master_process on;"[0m[m
+             ├─[0;38;5;245m6069 "nginx: worker process"[0m[m
+             ├─[0;38;5;245m6070 "nginx: worker process"[0m[m
+             ├─[0;38;5;245m6071 "nginx: worker process"[0m[m
+             ├─[0;38;5;245m6072 "nginx: worker process"[0m[m
+             └─[0;38;5;245m6073 "nginx: worker process"[0m[m
+[m
+Dec 15 20:00:13 Rana systemd[1]: Starting nginx.service - A high performance web server and a reverse proxy server...[m
+Dec 15 20:00:14 Rana systemd[1]: Started nginx.service - A high performance web server and a reverse proxy server.[m
+[K[?1l>                                                                                                                     ]0;kamod@Rana: ~/Secure_Web_Server_Project
+[0m[27m[24m[J[32m┌──([1m[32m[34mkamod㉿Rana[0m[34m[32m)-[[1m[32m[39m~/Secure_Web_Server_Project[0m[32m]
+└─[1m[32m[34m$[0m[34m[39m [K[?1h=[?2004hs[4ms[24m[4ms[24m[38;5;244mudo systemctl status nginx[39m[26D[4ms[39m[4mu[24m[24m[36ms[24m[36mu[39m[36ms[36mu[36md[39m[39m[4ms[39m[4mu[39m[4md[24m[4md[39m[4mo[24m[4m[32ms[4m[32mu[4m[32md[4m[32mo[24m[39m[4m[32mo[4m[32m [24m[39m[4m[32mo[24m[39m[24m[39m [39mm[39m [39m [39m [39m [39m [39m [39m [39m [39m [39m [39m [39m [39m [39m [39m [39m [39m [39m [39m [39m [39m [21D[4mm[24m[4mm[4mk[24m[4mk[4md[24m[4md[4mi[24m[4mi[4mr[24m[24m[36mm[24m[36mk[24m[36md[24m[36mi[24m[36mr[39m[36mr[36m [39m[36mr[39m[39m -[32m-[39m[32m-[32mp[39m[32mp[32m [39m[32mp[39m[39m /[1m/[0m[1m/[1me[0m[1me[1mt[0m[1mt[1mc[0m[1mc[1m/[0m[1m/[1mn[0m[1mn[1mg[0m[1mg[1mi[0m[1mi[1mn[0m[1mn[1mx[0m[1mx[1m/[0m[1m/[1ms[0m[1ms[1ms[0m[13D[0m/[0me[0mt[0mc[0m/[0mn[0mg[0mi[0mn[0mx[0m/[0ms[0msl[?1l>[?2004l
+                                                                                                                     ]0;kamod@Rana: ~/Secure_Web_Server_Project
+[0m[27m[24m[J[32m┌──([1m[32m[34mkamod㉿Rana[0m[34m[32m)-[[1m[32m[39m~/Secure_Web_Server_Project[0m[32m]
+└─[1m[32m[34m$[0m[34m[39m [K[?1h=[?2004hsudo openssl req -x509 -nodes -days 365 -newkey rsa:2048 -keyout /etc/nginx/ssl/nginx.key -out /etc/nginx/ssl/nginx.crt -subj "/C=IN/ST=State/L=City/O=College/OU=IT/CN=localhost"[K
+[K[A[A[4C[4m[32ms[4m[32mu[4m[32md[4m[32mo[24m[39m [36mo[36mp[36me[36mn[36ms[36ms[36ml[39m[5C[32m-[32mx[32m5[32m0[32m9[39m [32m-[32mn[32mo[32md[32me[32ms[39m [32m-[32md[32ma[32my[32ms[39m[5C[32m-[32mn[32me[32mw[32mk[32me[32my[39m[10C[32m-[32mk[32me[32my[32mo[32mu[32mt[39m[26C[32m-[32mo[32mu[32mt[39m[1B[91D[32m-[32ms[32mu[32mb[32mj[39m [33m"[33m/[33mC[33m=[33mI[33mN[33m/[33mS[33mT[33m=[33mS[33mt[33ma[33mt[33me[33m/[33mL[33m=[33mC[33mi[33mt[33my[33m/[33mO[33m=[33mC[33mo[33ml[33ml[33me[33mg[33me[33m/[33mO[33mU[33m=[33mI[33mT[33m/[33mC[33mN[33m=[33ml[33mo[33mc[33ma[33ml[33mh[33mo[33ms[33mt[33m"[39m[1B[K[?1l>[?2004l
+...+++++++++++++++++++++++++++++++++++++++*......+...+++++++++++++++++++++++++++++++++++++++*........+........+.+..+.........+.........+.......+..+.+...........+...+......+....+...+........+......+.+............+..+........................+.......+..+.+...........+.+..............+...+...+.........++++++
+...+........+....+.........+..+...+....+...+.....+.......+......+++++++++++++++++++++++++++++++++++++++*........+.+++++++++++++++++++++++++++++++++++++++*.........................+...+..+.........+..........+..+....+...............+...........+...+.......+...+.....+.+..............+...................+...+.....+.......+...+...+......+.........++++++
+-----
+                                                                                                                     ]0;kamod@Rana: ~/Secure_Web_Server_Project
+[0m[27m[24m[J[32m┌──([1m[32m[34mkamod㉿Rana[0m[34m[32m)-[[1m[32m[39m~/Secure_Web_Server_Project[0m[32m]
+└─[1m[32m[34m$[0m[34m[39m [K[?1h=[?2004hs[4ms[24m[4ms[24m[38;5;244mudo openssl req -x509 -nodes -days 365 -newkey rsa:2048 -keyout /etc/nginx/ssl/nginx.key -out /etc/nginx/ssl/ngi[38;5;244mn[38;5;244mx.crt -subj "/C=IN/ST=State/L=City/O=College/OU=IT/CN=localhost"[39m[K
+[K[A[A[5C[4ms[39m[4mu[24m[2B[K[A[A[6C[24m[36ms[24m[36mu[39m[36ms[36mu[36md[39m[39m[4ms[39m[4mu[39m[4md[24m[4md[39m[4mo[24m[4m[32ms[4m[32mu[4m[32md[4m[32mo[24m[39m[4m[32mo[4m[32m [24m[39m[4m[32mo[24m[39m[24m[39m [39mc[K[1B[K[1B[K[A[A[10C[4mc[24m[38;5;244mhmod 777 VBoxLinuxAdditions.run[39m[31D[4mc[39m[4mh[24m[4mh[39m[4mm[24m[4mm[39m[4mo[24m[4mo[39m[4md[24m[24m[36mc[24m[36mh[24m[36mm[24m[36mo[24m[36md[39m[36md[36m [39m[36md[39m[39m [39m6[39m [39m [39m [39m [39m [39m [39m [39m [39m [39m [39m [39m [39m [39m [39m [39m [39m [39m [39m [39m [39m [39m [39m [39m [39m [25D00 /[1m/[0m[1m/[1me[0m[1me[1mt[0m[1mt[1mc[0m[1mc[1m/[0m[1m/[1mn[0m[1mn[1mg[0m[1mg[1mi[0m[1mi[1mn[0m[1mn[1mx[0m[1mx[1m/[0m[1m/[1ms[0m[1ms[1ms[0m[1ms[1ml[0m[1ml[1m/[0m[1m/[1mn[0m[1mn[1mg[0m[1mg[1mi[0m[1mi[1mn[0m[1mn[1mx[0m[1mx[1m.[0m[1m.[1mk[0m[1mk[1me[0m[1me[1my[0m[?1l>[?2004l[1B                                                                                                                     ]0;kamod@Rana: ~/Secure_Web_Server_Project
+[0m[27m[24m[J[32m┌──([1m[32m[34mkamod㉿Rana[0m[34m[32m)-[[1m[32m[39m~/Secure_Web_Server_Project[0m[32m]
+└─[1m[32m[34m$[0m[34m[39m [K[?1h=[?2004hs[4ms[24m[4ms[24m[38;5;244mudo chmod 600 /etc/nginx/ssl/nginx.key[39m[38D[4ms[39m[4mu[24m[24m[36ms[24m[36mu[39m[36ms[36mu[36md[39m[39m[4ms[39m[4mu[39m[4md[24m[4md[39m[4mo[24m[4m[32ms[4m[32mu[4m[32md[4m[32mo[24m[39m[4m[32mo[4m[32m [24m[39m[4m[32mo[24m[39m[24m[39m [39mc[4mc[24m[4mc[39m[4mh[24m[4mh[39m[4mm[24m[4mm[39m[4mo[24m[4mo[39m[4md[24m[24m[36mc[24m[36mh[24m[36mm[24m[36mo[24m[36md[39m[36md[36m [39m[36md[39m[39m [39m6[39m4[39m [39m [39m [39m [39m [39m [39m [39m [39m [39m [39m [39m [39m [39m [39m [39m [39m [39m [39m [39m [39m [39m [39m [39m [39m [39m [26D4 etc/ [1C etc/ etc[1m/[0m[1C[1C[1Cc c c [0m/c [1C  /[1m/[0m[1m/[1me[0m[1me[1mt[0m[1mt[1mc[0m[1mc[1m/[0m[1m/[1mn[0m[1mn[1mg[0m[1mg[1mi[0m[1mi[1mn[0m[1mn[1mx[0m[1mx[1m/[0m[1m/[1ms[0m[1ms[1ms[0m[1ms[1ml[0m[1ml[1m/[0m[1m/[1mn[0m[1mn[1mg[0m[1mg[1mi[0m[1mi[1mn[0m[1mn[1mx[0m[1mx[1m.[0m[1m.[1mc[0m[1mc[1mr[0m[1mr[1mt[0m[?1l>[?2004l
+                                                                                                                     ]0;kamod@Rana: ~/Secure_Web_Server_Project
+[0m[27m[24m[J[32m┌──([1m[32m[34mkamod㉿Rana[0m[34m[32m)-[[1m[32m[39m~/Secure_Web_Server_Project[0m[32m]
+└─[1m[32m[34m$[0m[34m[39m [K[?1h=[?2004hls -l /etc/nginx/ssl
+[K[A[4C[36ml[36ms[39m [32m-[32ml[39m [1m/[1me[1mt[1mc[1m/[1mn[1mg[1mi[1mn[1mx[1m/[1ms[1ms[1ml[0m[1B[K[?1l>[?2004l
+total 8
+-rw-r--r-- 1 root root 1318 Dec 15 20:26 nginx.crt
+-rw------- 1 root root 1704 Dec 15 20:26 nginx.key
+                                                                                                                     ]0;kamod@Rana: ~/Secure_Web_Server_Project
+[0m[27m[24m[J[32m┌──([1m[32m[34mkamod㉿Rana[0m[34m[32m)-[[1m[32m[39m~/Secure_Web_Server_Project[0m[32m]
+└─[1m[32m[34m$[0m[34m[39m [K[?1h=[?2004hsudo nano /etc/nginx/sites-available/secure-site
+[K[A[4C[4m[32ms[4m[32mu[4m[32md[4m[32mo[24m[39m [36mn[36ma[36mn[36mo[39m[1B[K[?1l>[?2004l
+[?2004h[?1049h[22;0;0t[1;44r(B[m[4l[?7h[39;49m[?1h=[?1h=[?25l[39;49m(B[m[H[2J[42;53H(B[0;7m[ New File ](B[m[H(B[0;7m  GNU nano 8.7                            /etc/nginx/sites-available/secure-site                                     [1;116H(B[m[43d(B[0;7m^G(B[m Help[43;17H(B[0;7m^O(B[m Write Out    (B[0;7m^F(B[m Where Is     (B[0;7m^K(B[m Cut[43;65H(B[0;7m^T(B[m Execute[81G(B[0;7m^C(B[m Location     (B[0;7mM-U(B[m Undo[44d(B[0;7m^X(B[m Exit[44;17H(B[0;7m^R(B[m Read File    (B[0;7m^\(B[m Replace[49G(B[0;7m^U(B[m Paste[44;65H(B[0;7m^J(B[m Justify[81G(B[0;7m^/(B[m Go To Line   (B[0;7mM-E(B[m Redo[2d[?12l[?25h[?25l[1;82H(B[0;7m*[42d(B[m[K[1;116H[2dserver {[3;5Hlisten 80;[4;5Hserver_name localhost;[5;5Hreturn 301 https://$host$request_uri;[6d}[8dserver {[9;5Hlisten 443 ssl;[10;5Hserver_name localhost;[12;5Hssl_certificate /etc/nginx/ssl/nginx.crt;[13;5Hssl_certificate_key /etc/nginx/ssl/nginx.key;[15;5Hroot /var/www/html;[16;5Hindex index.html;[18;5Hssl_protocols TLSv1.2 TLSv1.3;[20;5Hadd_header X-Frame-Options DENY;[21;5Hadd_header X-Content-Type-Options nosniff;[22;5Hadd_header X-XSS-Protection "1; mode=block";[24;5Hlocation / {[25;9Htry_files $uri $uri/ =404;[26;5H}[27d}[28d[?12l[?25h[?25l[43;17H       (B[0;7mM-D(B[m DOS Format         (B[0;7mM-A(B[m Append[43;65H     (B[0;7mM-B(B[m Backup File        (B[0;7m^T(B[m Browse[K[44;2H(B[0;7mC(B[m Cancel[17G       (B[0;7mM-M(B[m Mac Format         (B[0;7mM-P(B[m Prepend[65G     (B[0;7m^Q(B[m Discard buffer[K[43;102H[A(B[0;7mWrite to File: /etc/nginx/sites-available/secure-site                                                                [42;54H(B[m[?12l[?25h[?25l[1K (B[0;7m[ Writing... ](B[m[K[1;82H(B[0;7m [116G(B[m[42;50H(B[0;7m[ Wrote 26 lines ](B[m[43;17H(B[0;7m^O(B[m Write Out    (B[0;7m^F(B[m Where Is     (B[0;7m^K(B[m Cut  [43;65H(B[0;7m^T(B[m Execute      (B[0;7m^C(B[m Location     (B[0;7mM-U(B[m Undo[44;2H(B[0;7mX(B[m Exit  [17G(B[0;7m^R(B[m Read File    (B[0;7m^\(B[m Replace      (B[0;7m^U(B[m Paste [65G(B[0;7m^J(B[m Justify      (B[0;7m^/(B[m Go To Line   (B[0;7mM-E(B[m Redo[?12l[?25h[28d[?25l[42d[J[44d[?12l[?25h[44;1H[?1049l[23;0;0t[?1l>[?2004l                                                                                                                     ]0;kamod@Rana: ~/Secure_Web_Server_Project
+[0m[27m[24m[J[32m┌──([1m[32m[34mkamod㉿Rana[0m[34m[32m)-[[1m[32m[39m~/Secure_Web_Server_Project[0m[32m]
+└─[1m[32m[34m$[0m[34m[39m [K[?1h=[?2004hsudo ln -s /etc/nginx/sites-available/secure-site /etc/nginx/sites-enabled/
+sudo rm /etc/nginx/sites-enabled/default[K
+[K[A[A[4C[4m[32ms[4m[32mu[4m[32md[4m[32mo[24m[39m [36ml[36mn[39m [32m-[32ms[39m [1m/[1me[1mt[1mc[1m/[1mn[1mg[1mi[1mn[1mx[1m/[1ms[1mi[1mt[1me[1ms[1m-[1ma[1mv[1ma[1mi[1ml[1ma[1mb[1ml[1me[1m/[1ms[1me[1mc[1mu[1mr[1me[1m-[1ms[1mi[1mt[1me[0m [1m/[1me[1mt[1mc[1m/[1mn[1mg[1mi[1mn[1mx[1m/[1ms[1mi[1mt[1me[1ms[1m-[1me[1mn[1ma[1mb[1ml[1me[1md[1m/[0m[1B[4m[32ms[4m[32mu[4m[32md[4m[32mo[24m[39m [36mr[36mm[39m [1m/[1me[1mt[1mc[1m/[1mn[1mg[1mi[1mn[1mx[1m/[1ms[1mi[1mt[1me[1ms[1m-[1me[1mn[1ma[1mb[1ml[1me[1md[1m/[1md[1me[1mf[1ma[1mu[1ml[1mt[0m[1B[K[?1l>[?2004l
+                                                                                                                     ]0;kamod@Rana: ~/Secure_Web_Server_Project
+[0m[27m[24m[J[32m┌──([1m[32m[34mkamod㉿Rana[0m[34m[32m)-[[1m[32m[39m~/Secure_Web_Server_Project[0m[32m]
+└─[1m[32m[34m$[0m[34m[39m [K[?1h=[?2004hs[4ms[24m[4ms[24m[38;5;244mudo ln -s /etc/nginx/sites-available/secure-site /etc/nginx/sites-enabled/[39m
+[38;5;244msudo rm /etc/nginx/sites-enabled/default[39m[K
+[K[A[A[5C[4ms[39m[4mu[24m[2B[K[A[A[6C[24m[36ms[24m[36mu[39m[36ms[36mu[36md[39m[39m[4ms[39m[4mu[39m[4md[24m[4md[39m[4mo[24m[4m[32ms[4m[32mu[4m[32md[4m[32mo[24m[39m[4m[32mo[4m[32m [24m[39m[4m[32mo[24m[39m[24m[39m [39mn[39m [39m [39m [39m [39m [39m [39m [39m [39m [39m [39m [39m [39m [39m [39m [39m [39m [39m [39m [39m [39m [39m [39m [39m [39m [39m [39m [39m [39m [39m [39m [39m [39m [39m [39m [39m [39m [39m [39m [39m [39m [39m [39m [39m [39m [39m [39m [39m [39m [39m [39m [39m [39m [39m [39m [39m [39m [39m [39m [39m [39m [39m [39m [39m [39m [39m [39m [39m [39m [1B[K[1B[K[A[A[10C[4mn[24m[38;5;244mano /etc/nginx/sites-available/secure-site[1B[39m[K[A[10C[4mn[39m[4mg[24m[39m [39m [39m [39m [39m [39m [39m [39m [39m [39m [39m [39m [39m [39m [39m [39m [39m [39m [39m [39m [39m [39m [39m [39m [39m [39m [39m [39m [39m [39m [39m [39m [39m [39m [39m [39m [39m [39m [39m [39m [39m [1B[K[A[11C[4mg[4mi[24m[4mi[4mn[24m[4mn[4mx[24m[24m[36mn[24m[36mg[24m[36mi[24m[36mn[24m[36mx[39m[36mx[36m [39m[36mx[39m[39m -[32m-[39m[32m-[32mt[39m[?1l>[?2004l[1Bnginx: the configuration file /etc/nginx/nginx.conf syntax is ok
+nginx: configuration file /etc/nginx/nginx.conf test is successful
+                                                                                                                     ]0;kamod@Rana: ~/Secure_Web_Server_Project
+[0m[27m[24m[J[32m┌──([1m[32m[34mkamod㉿Rana[0m[34m[32m)-[[1m[32m[39m~/Secure_Web_Server_Project[0m[32m]
+└─[1m[32m[34m$[0m[34m[39m [K[?1h=[?2004hcurl -Ik https://localhost
+[K[A[4C[36mc[36mu[36mr[36ml[39m [32m-[32mI[32mk[39m[1B[K[?1l>[?2004l
+curl: (7) Failed to connect to localhost port 443 after 5 ms: Could not connect to server
+                                                                                                                     ]0;kamod@Rana: ~/Secure_Web_Server_Project
+[0m[27m[24m[J[32m┌──([1m[32m[34mkamod㉿Rana[0m[34m[32m)-[[1m[32m[39m~/Secure_Web_Server_Project[0m[32m]
+└─[1m[32m[34m$[0m[34m[39m [K[?1h=[?2004hsudo systemctl status nginx
+[K[A[4C[4m[32ms[4m[32mu[4m[32md[4m[32mo[24m[39m [36ms[36my[36ms[36mt[36me[36mm[36mc[36mt[36ml[39m[1B[K[?1l>[?2004l
+[?1h=[0;1;32m●[0m nginx.service - A high performance web server and a reverse proxy server[m
+     Loaded: loaded (]8;;file://Rana/usr/lib/systemd/system/nginx.service\/usr/lib/systemd/system/nginx.service]8;;\; [0;1;32menabled[0m; preset: [0;1;38:5:185mdisabled[0m)[m]8;;\
+     Active: [0;1;32mactive (running)[0m since Mon 2025-12-15 20:00:14 IST; 38min ago[m
+ Invocation: 936e8ead14a344fd8ecc842abaf35434[m
+       Docs: ]8;;man:nginx(8)\man:nginx(8)]8;;\[m]8;;\
+   Main PID: 6068 (nginx)[m
+      Tasks: 6[0;38;5;245m (limit: 5095)[0m[m
+     Memory: 6.8M (peak: 8M)[m
+        CPU: 89ms[m
+     CGroup: /system.slice/nginx.service[m
+             ├─[0;38;5;245m6068 "nginx: master process /usr/sbin/nginx -g daemon on; master_process on;"[0m[m
+             ├─[0;38;5;245m6069 "nginx: worker process"[0m[m
+             ├─[0;38;5;245m6070 "nginx: worker process"[0m[m
+             ├─[0;38;5;245m6071 "nginx: worker process"[0m[m
+             ├─[0;38;5;245m6072 "nginx: worker process"[0m[m
+             └─[0;38;5;245m6073 "nginx: worker process"[0m[m
+[m
+Dec 15 20:00:13 Rana systemd[1]: Starting nginx.service - A high performance web server and a reverse proxy server...[m
+Dec 15 20:00:14 Rana systemd[1]: Started nginx.service - A high performance web server and a reverse proxy server.[m
+[K[?1l>                                                                                                                     ]0;kamod@Rana: ~/Secure_Web_Server_Project
+[0m[27m[24m[J[32m┌──([1m[32m[34mkamod㉿Rana[0m[34m[32m)-[[1m[32m[39m~/Secure_Web_Server_Project[0m[32m]
+└─[1m[32m[34m$[0m[34m[39m [K[?1h=[?2004hsudo ss -tulpn | grep 443
+[K[A[4C[4m[32ms[4m[32mu[4m[32md[4m[32mo[24m[39m [36ms[36ms[39m [32m-[32mt[32mu[32ml[32mp[32mn[39m [1m[34m|[0m[39m [36mg[36mr[36me[36mp[39m[1B[K[?1l>[?2004l
+                                                                                                                     ]0;kamod@Rana: ~/Secure_Web_Server_Project
+[0m[27m[24m[J[32m┌──([1m[32m[34mkamod㉿Rana[0m[34m[32m)-[[1m[32m[39m~/Secure_Web_Server_Project[0m[32m]
+└─[1m[32m[34m$[0m[34m[39m [K[?1h=[?2004hs[4ms[24m[4ms[24m[38;5;244mudo ss -tulpn | grep 443[39m
+[K[A[5C[4ms[39m[4mu[24m[1B[K[A[6C[24m[36ms[24m[36mu[39m[36ms[36mu[36md[39m[39m[4ms[39m[4mu[39m[4md[24m[4md[39m[4mo[24m[4m[32ms[4m[32mu[4m[32md[4m[32mo[24m[39m[4m[32mo[4m[32m [24m[39m[4m[32mo[24m[39m[24m[39m [39mn[39m [39m [39m [39m [39m [39m [39m [39m [39m [39m [39m [39m [39m [39m [39m [39m [39m [39m [39m [1B[K[A[10C[4mn[24m[38;5;244mginx -t[39m[4mn[39m[4mg[24m[4mg[39m[4mi[24m[4mi[39m[4mn[24m[4mn[39m[4mx[24m[24m[36mn[24m[36mg[24m[36mi[24m[36mn[24m[36mx[39m[36mx[36m [39m[36mx[39m[39m [39m-[32m-[39m[32m-[32mt[39m[?1l>[?2004l[1B[sudo] password for kamod: 
+nginx: the configuration file /etc/nginx/nginx.conf syntax is ok
+nginx: configuration file /etc/nginx/nginx.conf test is successful
+                                                                                                                     ]0;kamod@Rana: ~/Secure_Web_Server_Project
+[0m[27m[24m[J[32m┌──([1m[32m[34mkamod㉿Rana[0m[34m[32m)-[[1m[32m[39m~/Secure_Web_Server_Project[0m[32m]
+└─[1m[32m[34m$[0m[34m[39m [K[?1h=[?2004hls -l /etc/nginx/sites-available/
+[K[A[4C[36ml[36ms[39m [32m-[32ml[39m [1m/[1me[1mt[1mc[1m/[1mn[1mg[1mi[1mn[1mx[1m/[1ms[1mi[1mt[1me[1ms[1m-[1ma[1mv[1ma[1mi[1ml[1ma[1mb[1ml[1me[1m/[0m[1B[K[?1l>[?2004l
+total 8
+-rw-r--r-- 1 root root 2412 Sep  8 23:36 default
+-rw-r--r-- 1 root root  527 Dec 15 20:32 secure-site
+                                                                                                                     ]0;kamod@Rana: ~/Secure_Web_Server_Project
+[0m[27m[24m[J[32m┌──([1m[32m[34mkamod㉿Rana[0m[34m[32m)-[[1m[32m[39m~/Secure_Web_Server_Project[0m[32m]
+└─[1m[32m[34m$[0m[34m[39m [K[?1h=[?2004hls -l /etc/nginx/sites-enabled/
+[K[A[4C[36ml[36ms[39m [32m-[32ml[39m [1m/[1me[1mt[1mc[1m/[1mn[1mg[1mi[1mn[1mx[1m/[1ms[1mi[1mt[1me[1ms[1m-[1me[1mn[1ma[1mb[1ml[1me[1md[1m/[0m[1B[K[?1l>[?2004l
+total 0
+lrwxrwxrwx 1 root root 38 Dec 15 20:33 [0m[01;36msecure-site[0m -> /etc/nginx/sites-available/secure-site
+                                                                                                                     ]0;kamod@Rana: ~/Secure_Web_Server_Project
+[0m[27m[24m[J[32m┌──([1m[32m[34mkamod㉿Rana[0m[34m[32m)-[[1m[32m[39m~/Secure_Web_Server_Project[0m[32m]
+└─[1m[32m[34m$[0m[34m[39m [K[?1h=[?2004hls -l /etc/nginx/ssl
+[K[A[4C[36ml[36ms[39m [32m-[32ml[39m [1m/[1me[1mt[1mc[1m/[1mn[1mg[1mi[1mn[1mx[1m/[1ms[1ms[1ml[0m[1B[K[?1l>[?2004l
+total 8
+-rw-r--r-- 1 root root 1318 Dec 15 20:26 nginx.crt
+-rw------- 1 root root 1704 Dec 15 20:26 nginx.key
+                                                                                                                     ]0;kamod@Rana: ~/Secure_Web_Server_Project
+[0m[27m[24m[J[32m┌──([1m[32m[34mkamod㉿Rana[0m[34m[32m)-[[1m[32m[39m~/Secure_Web_Server_Project[0m[32m]
+└─[1m[32m[34m$[0m[34m[39m [K[?1h=[?2004hsudo systemctl restart nginx
+[K[A[4C[4m[32ms[4m[32mu[4m[32md[4m[32mo[24m[39m [36ms[36my[36ms[36mt[36me[36mm[36mc[36mt[36ml[39m[1B[K[?1l>[?2004l
+                                                                                                                     ]0;kamod@Rana: ~/Secure_Web_Server_Project
+[0m[27m[24m[J[32m┌──([1m[32m[34mkamod㉿Rana[0m[34m[32m)-[[1m[32m[39m~/Secure_Web_Server_Project[0m[32m]
+└─[1m[32m[34m$[0m[34m[39m [K[?1h=[?2004hsudo systemctl status nginx
+[K[A[4C[4m[32ms[4m[32mu[4m[32md[4m[32mo[24m[39m [36ms[36my[36ms[36mt[36me[36mm[36mc[36mt[36ml[39m[1B[K[?1l>[?2004l
+[?1h=[0;1;32m●[0m nginx.service - A high performance web server and a reverse proxy server[m
+     Loaded: loaded (]8;;file://Rana/usr/lib/systemd/system/nginx.service\/usr/lib/systemd/system/nginx.service]8;;\; [0;1;32menabled[0m; preset: [0;1;38:5:185mdisabled[0m)[m]8;;\
+     Active: [0;1;32mactive (running)[0m since Mon 2025-12-15 21:30:30 IST; 44s ago[m
+ Invocation: d1075a3dd66247499006e5f44e5a543c[m
+       Docs: ]8;;man:nginx(8)\man:nginx(8)]8;;\[m]8;;\
+    Process: 31752 ExecStartPre=/usr/sbin/nginx -t -q -g daemon on; master_process on; (code=exited, status=0/SUCCES[m[7m>[27m
+    Process: 31753 ExecStart=/usr/sbin/nginx -g daemon on; master_process on; (code=exited, status=0/SUCCESS)[m
+   Main PID: 31755 (nginx)[m
+      Tasks: 6[0;38;5;245m (limit: 5095)[0m[m
+     Memory: 5.8M (peak: 6.4M)[m
+        CPU: 87ms[m
+     CGroup: /system.slice/nginx.service[m
+             ├─[0;38;5;245m31755 "nginx: master process /usr/sbin/nginx -g daemon on; master_process on;"[0m[m
+             ├─[0;38;5;245m31756 "nginx: worker process"[0m[m
+             ├─[0;38;5;245m31757 "nginx: worker process"[0m[m
+             ├─[0;38;5;245m31758 "nginx: worker process"[0m[m
+             ├─[0;38;5;245m31759 "nginx: worker process"[0m[m
+             └─[0;38;5;245m31760 "nginx: worker process"[0m[m
+[m
+Dec 15 21:30:30 Rana systemd[1]: Starting nginx.service - A high performance web server and a reverse proxy server...[m
+Dec 15 21:30:30 Rana systemd[1]: Started nginx.service - A high performance web server and a reverse proxy server.[m
+[7mlines 1-21/21 (END)[27m[K[K [KESCESC[KOO[KDD[H[2J[H[H[2J[H[0;1;32m●[0m nginx.service - A high performance web server and a reverse proxy server[m
+     Loaded: loaded (]8;;file://Rana/usr/lib/systemd/system/nginx.service\/usr/lib/systemd/system/nginx.service]8;;\; [0;1;32menabled[0m; preset: [0;1;38:5:185mdisabled[0m)[m]8;;\
+     Active: [0;1;32mactive (running)[0m since Mon 2025-12-15 21:30:30 IST; 44s ago[m
+ Invocation: d1075a3dd66247499006e5f44e5a543c[m
+       Docs: ]8;;man:nginx(8)\man:nginx(8)]8;;\[m]8;;\
+    Process: 31752 ExecStartPre=/usr/sbin/nginx -t -q -g daemon on; master_process on; (code=exited, status=0/SUCCES[m[7m>[27m
+    Process: 31753 ExecStart=/usr/sbin/nginx -g daemon on; master_process on; (code=exited, status=0/SUCCESS)[m
+   Main PID: 31755 (nginx)[m
+      Tasks: 6[0;38;5;245m (limit: 5095)[0m[m
+     Memory: 5.8M (peak: 6.4M)[m
+        CPU: 87ms[m
+     CGroup: /system.slice/nginx.service[m
+             ├─[0;38;5;245m31755 "nginx: master process /usr/sbin/nginx -g daemon on; master_process on;"[0m[m
+             ├─[0;38;5;245m31756 "nginx: worker process"[0m[m
+             ├─[0;38;5;245m31757 "nginx: worker process"[0m[m
+             ├─[0;38;5;245m31758 "nginx: worker process"[0m[m
+             ├─[0;38;5;245m31759 "nginx: worker process"[0m[m
+             └─[0;38;5;245m31760 "nginx: worker process"[0m[m
+[m
+Dec 15 21:30:30 Rana systemd[1]: Starting nginx.service - A high performance web server and a reverse proxy server...[m
+Dec 15 21:30:30 Rana systemd[1]: Started nginx.service - A high performance web server and a reverse proxy server.[m
+[1m~[0m
+[1m~[0m
+[1m~[0m
+[1m~[0m
+[1m~[0m
+[1m~[0m
+[1m~[0m
+[1m~[0m
+[1m~[0m
+[1m~[0m
+[1m~[0m
+[1m~[0m
+[1m~[0m
+[1m~[0m
+[1m~[0m
+[1m~[0m
+[1m~[0m
+[1m~[0m
+[1m~[0m
+[1m~[0m
+[1m~[0m
+[1m~[0m
+[7mlines 1-21/21 (END)[27m[K[K [KESCESC[KOO[KCC[H[2J[H[H[2J[H[0;1;32m[0mrse proxy server[m
+]8;;file://Rana/usr/lib/systemd/system/nginx.service\]8;;\; [0;1;32menabled[0m; preset: [0;1;38:5:185mdisabled[0m)[m]8;;\
+[0;1;32m[0m0 IST; 44s ago[m
+[m
+[m]8;;\
+aemon on; master_process on; (code=exited, status=0/SUCCESS)[m
+ master_process on; (code=exited, status=0/SUCCESS)[m
+[m
+[m
+[m
+[m
+[m
+[0;38;5;245mx -g daemon on; master_process on;"[0m[m
+[m
+[m
+[m
+[m
+[m
+[m
+A high performance web server and a reverse proxy server...[m
+ high performance web server and a reverse proxy server.[m
+[1m~[0m
+[1m~[0m
+[1m~[0m
+[1m~[0m
+[1m~[0m
+[1m~[0m
+[1m~[0m
+[1m~[0m
+[1m~[0m
+[1m~[0m
+[1m~[0m
+[1m~[0m
+[1m~[0m
+[1m~[0m
+[1m~[0m
+[1m~[0m
+[1m~[0m
+[1m~[0m
+[1m~[0m
+[1m~[0m
+[1m~[0m
+[1m~[0m
+[7mlines 1-21/21 (END)[27m[K[K [KESCESC[KOO[KAA[K[K[7mlines 1-21/21 (END)[27m[K[K [KESCESC[KOO[KAA[K[K[7mlines 1-21/21 (END)[27m[K[K [KESCESC[KOO[KAA[K[K[7mlines 1-21/21 (END)[27m[K[K [KESCESC[KOO[KAA[K[K[7mlines 1-21/21 (END)[27m[K[K [KESCESC[KOO[KAA[K[K[7mlines 1-21/21 (END)[27m[K[K [KESCESC[KOO[KAA[K[K[7mlines 1-21/21 (END)[27m[K[K [KESCESC[KOO[KAA[K[K[7mlines 1-21/21 (END)[27m[K[K [KESCESC[KOO[KAA[K[K[7mlines 1-21/21 (END)[27m[K[K [KESCESC[KOO[KAA[K[K[7mlines 1-21/21 (END)[27m[K[K [KESCESC[KOO[KAA[K[K[7mlines 1-21/21 (END)[27m[K[K [KESCESC[KOO[KBB[K[K[7mlines 1-21/21 (END)[27m[K[K[K[7mlines 1-21/21 (END)[27m[K[K[K[7mlines 1-21/21 (END)[27m[K[K[K[7mlines 1-21/21 (END)[27m[K[K[K[7mlines 1-21/21 (END)[27m[K[K[K[7mlines 1-21/21 (END)[27m[K[K[K[7mlines 1-21/21 (END)[27m[K[K[K[7mlines 1-21/21 (END)[27m[K[K [KESCESC[KOO[KDD[H[2J[H[H[2J[H[0;1;32m●[0m nginx.service - A high performance web server and a reverse proxy server[m
+     Loaded: loaded (]8;;file://Rana/usr/lib/systemd/system/nginx.service\/usr/lib/systemd/system/nginx.service]8;;\; [0;1;32menabled[0m; preset: [0;1;38:5:185mdisabled[0m)[m]8;;\
+     Active: [0;1;32mactive (running)[0m since Mon 2025-12-15 21:30:30 IST; 44s ago[m
+ Invocation: d1075a3dd66247499006e5f44e5a543c[m
+       Docs: ]8;;man:nginx(8)\man:nginx(8)]8;;\[m]8;;\
+    Process: 31752 ExecStartPre=/usr/sbin/nginx -t -q -g daemon on; master_process on; (code=exited, status=0/SUCCES[m[7m>[27m
+    Process: 31753 ExecStart=/usr/sbin/nginx -g daemon on; master_process on; (code=exited, status=0/SUCCESS)[m
+   Main PID: 31755 (nginx)[m
+      Tasks: 6[0;38;5;245m (limit: 5095)[0m[m
+     Memory: 5.8M (peak: 6.4M)[m
+        CPU: 87ms[m
+     CGroup: /system.slice/nginx.service[m
+             ├─[0;38;5;245m31755 "nginx: master process /usr/sbin/nginx -g daemon on; master_process on;"[0m[m
+             ├─[0;38;5;245m31756 "nginx: worker process"[0m[m
+             ├─[0;38;5;245m31757 "nginx: worker process"[0m[m
+             ├─[0;38;5;245m31758 "nginx: worker process"[0m[m
+             ├─[0;38;5;245m31759 "nginx: worker process"[0m[m
+             └─[0;38;5;245m31760 "nginx: worker process"[0m[m
+[m
+Dec 15 21:30:30 Rana systemd[1]: Starting nginx.service - A high performance web server and a reverse proxy server...[m
+Dec 15 21:30:30 Rana systemd[1]: Started nginx.service - A high performance web server and a reverse proxy server.[m
+[1m~[0m
+[1m~[0m
+[1m~[0m
+[1m~[0m
+[1m~[0m
+[1m~[0m
+[1m~[0m
+[1m~[0m
+[1m~[0m
+[1m~[0m
+[1m~[0m
+[1m~[0m
+[1m~[0m
+[1m~[0m
+[1m~[0m
+[1m~[0m
+[1m~[0m
+[1m~[0m
+[1m~[0m
+[1m~[0m
+[1m~[0m
+[1m~[0m
+[7mlines 1-21/21 (END)[27m[K[K[?1l>
+                                                                                                                     ]0;kamod@Rana: ~/Secure_Web_Server_Project
+[0m[27m[24m[J[32m┌──([1m[32m[34mkamod㉿Rana[0m[34m[32m)-[[1m[32m[39m~/Secure_Web_Server_Project[0m[32m]
+└─[1m[32m[34m$[0m[34m[39m [K[?1h=[?2004h[?2004l
+                                                                                                                     ]0;kamod@Rana: ~/Secure_Web_Server_Project
+[0m[27m[24m[J[32m┌──([1m[32m[34mkamod㉿Rana[0m[34m[32m)-[[1m[32m[39m~/Secure_Web_Server_Project[0m[32m]
+└─[1m[32m[34m$[0m[34m[39m [K[?1h=[?2004hsudo nginx -t
+[K[A[4C[4m[32ms[4m[32mu[4m[32md[4m[32mo[24m[39m [36mn[36mg[36mi[36mn[36mx[39m [32m-[32mt[39m[1B[K[?1l>[?2004l
+nginx: the configuration file /etc/nginx/nginx.conf syntax is ok
+nginx: configuration file /etc/nginx/nginx.conf test is successful
+                                                                                                                     ]0;kamod@Rana: ~/Secure_Web_Server_Project
+[0m[27m[24m[J[32m┌──([1m[32m[34mkamod㉿Rana[0m[34m[32m)-[[1m[32m[39m~/Secure_Web_Server_Project[0m[32m]
+└─[1m[32m[34m$[0m[34m[39m [K[?1h=[?2004hgrep -R "listen 443" /etc/nginx
+[K[A[4C[36mg[36mr[36me[36mp[39m [32m-[32mR[39m [33m"[33ml[33mi[33ms[33mt[33me[33mn[33m [33m4[33m4[33m3[33m"[39m [1m/[1me[1mt[1mc[1m/[1mn[1mg[1mi[1mn[1mx[0m[1B[K[?1l>[?2004l
+[35m[K/etc/nginx/sites-enabled/secure-site[m[K[36m[K:[m[K    [01;31m[Klisten 443[m[K ssl;
+[35m[K/etc/nginx/sites-available/secure-site[m[K[36m[K:[m[K    [01;31m[Klisten 443[m[K ssl;
+[35m[K/etc/nginx/sites-available/default[m[K[36m[K:[m[K	# [01;31m[Klisten 443[m[K ssl default_server;
+grep: /etc/nginx/ssl/nginx.key: Permission denied
+                                                                                                                     ]0;kamod@Rana: ~/Secure_Web_Server_Project
+[0m[27m[24m[J[32m┌──([1m[32m[34mkamod㉿Rana[0m[34m[32m)-[[1m[32m[39m~/Secure_Web_Server_Project[0m[32m]
+└─[1m[32m[34m$[0m[34m[39m [K[?1h=[?2004hsudo systemctl restart nginx
+[K[A[4C[4m[32ms[4m[32mu[4m[32md[4m[32mo[24m[39m [36ms[36my[36ms[36mt[36me[36mm[36mc[36mt[36ml[39m[1B[K[?1l>[?2004l
+                                                                                                                     ]0;kamod@Rana: ~/Secure_Web_Server_Project
+[0m[27m[24m[J[32m┌──([1m[32m[34mkamod㉿Rana[0m[34m[32m)-[[1m[32m[39m~/Secure_Web_Server_Project[0m[32m]
+└─[1m[32m[34m$[0m[34m[39m [K[?1h=[?2004hsudo ss -tulpn | grep nginx
+[K[A[4C[4m[32ms[4m[32mu[4m[32md[4m[32mo[24m[39m [36ms[36ms[39m [32m-[32mt[32mu[32ml[32mp[32mn[39m [1m[34m|[0m[39m [36mg[36mr[36me[36mp[39m[1B[K[?1l>[?2004l
+tcp   LISTEN 0      511          0.0.0.0:443       0.0.0.0:*    users:(("[01;31m[Knginx[m[K",pid=38444,fd=6),("[01;31m[Knginx[m[K",pid=38443,fd=6),("[01;31m[Knginx[m[K",pid=38442,fd=6),("[01;31m[Knginx[m[K",pid=38441,fd=6),("[01;31m[Knginx[m[K",pid=38440,fd=6),("[01;31m[Knginx[m[K",pid=38439,fd=6))
+tcp   LISTEN 0      511          0.0.0.0:80        0.0.0.0:*    users:(("[01;31m[Knginx[m[K",pid=38444,fd=5),("[01;31m[Knginx[m[K",pid=38443,fd=5),("[01;31m[Knginx[m[K",pid=38442,fd=5),("[01;31m[Knginx[m[K",pid=38441,fd=5),("[01;31m[Knginx[m[K",pid=38440,fd=5),("[01;31m[Knginx[m[K",pid=38439,fd=5))
+                                                                                                                     ]0;kamod@Rana: ~/Secure_Web_Server_Project
+[0m[27m[24m[J[32m┌──([1m[32m[34mkamod㉿Rana[0m[34m[32m)-[[1m[32m[39m~/Secure_Web_Server_Project[0m[32m]
+└─[1m[32m[34m$[0m[34m[39m [K[?1h=[?2004hcurl -Ik https://localhost
+[K[A[4C[36mc[36mu[36mr[36ml[39m [32m-[32mI[32mk[39m[1B[K[?1l>[?2004l
+HTTP/1.1 200 OK
+[1mServer[0m: nginx
+[1mDate[0m: Mon, 15 Dec 2025 16:22:48 GMT
+[1mContent-Type[0m: text/html
+[1mContent-Length[0m: 10703
+[1mLast-Modified[0m: Sun, 14 Dec 2025 19:56:07 GMT
+[1mConnection[0m: keep-alive
+[1mETag[0m: "693f1657-29cf"
+[1mX-Frame-Options[0m: DENY
+[1mX-Content-Type-Options[0m: nosniff
+[1mX-XSS-Protection[0m: 1; mode=block
+[1mAccept-Ranges[0m: bytes
+
+                                                                                                                     ]0;kamod@Rana: ~/Secure_Web_Server_Project
+[0m[27m[24m[J[32m┌──([1m[32m[34mkamod㉿Rana[0m[34m[32m)-[[1m[32m[39m~/Secure_Web_Server_Project[0m[32m]
+└─[1m[32m[34m$[0m[34m[39m [K[?1h=[?2004h[A[0m[27m[24m[J[32m┌──([1m[32m[34mkamod㉿Rana[0m[34m[32m)-[[1m[32m[39m~/Secure_Web_Server_Project[0m[32m]
+└─[1m[32m[34m$[0m[34m[39m [A[0m[27m[24m[J[32m┌──([1m[32m[34mkamod㉿Rana[0m[34m[32m)-[[1m[32m[39m~/Secure_Web_Server_Project[0m[32m]
+└─[1m[32m[34m$[0m[34m[39m e[4me[24m[4me[4mx[24m[24m[36me[24m[36mx[39m[36me[36mx[36mi[39m[39m[4me[39m[4mx[39m[4mi[24m[4mi[4mt[24m[24m[36me[24m[36mx[24m[36mi[24m[36mt[39m[?1l>[?2004l
+
+Script done on 2025-12-15 22:04:53+05:30 [COMMAND_EXIT_CODE="0"]
